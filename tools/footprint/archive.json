@@ -100,7 +100,7 @@
       ],
       "prCount": 0,
       "skills": {},
-      "archivedAt": "2026-11-09T18:44:22.382Z",
+      "archivedAt": "2026-12-03T13:11:49.739Z",
       "countedPerMessageId": true
     },
     "3b58d538-ea23-42d9-bf93-4b2e25291e28": {
@@ -358,7 +358,7 @@
       ],
       "prCount": 3,
       "skills": {},
-      "archivedAt": "2026-11-09T18:44:22.382Z",
+      "archivedAt": "2026-12-03T13:11:49.739Z",
       "countedPerMessageId": true
     },
     "6fa23323-2a90-47e5-ae50-7f513831a1e7": {
@@ -447,7 +447,7 @@
       ],
       "prCount": 1,
       "skills": {},
-      "archivedAt": "2026-11-09T18:44:22.382Z",
+      "archivedAt": "2026-12-03T13:11:49.739Z",
       "countedPerMessageId": true
     },
     "5af3ea58-0b99-4148-b5ab-1a688ced8e89": {
@@ -1025,46 +1025,80 @@
         [
           1787163392554,
           1787163449113
+        ],
+        [
+          1795424892710,
+          1795426011689
         ]
       ],
       "projectKey": "git:d10143ad3128e919bef93e310937b12bbbb9a7ea",
       "projectName": "milk-me-not",
       "firstSeen": "2026-08-19T18:16:32.554Z",
-      "lastSeen": "2026-08-19T18:17:29.113Z",
-      "activeMs": 56559,
+      "lastSeen": "2026-11-23T09:26:51.689Z",
+      "activeMs": 1175538,
       "days": [
-        "2026-08-19"
+        "2026-08-19",
+        "2026-11-23"
       ],
-      "prompts": 1,
-      "assistantMessages": 4,
+      "prompts": 7,
+      "assistantMessages": 70,
       "compactions": 0,
       "apiErrors": 0,
       "webSearches": 0,
       "webFetches": 0,
       "totals": {
-        "input": 8,
-        "output": 3703,
-        "cacheWrite": 19422,
-        "cacheRead": 202417
+        "input": 156,
+        "output": 54296,
+        "cacheWrite": 381575,
+        "cacheRead": 11692761
       },
       "byModel": {
         "claude-opus-5": {
-          "input": 8,
-          "output": 3703,
-          "cacheWrite": 19422,
-          "cacheRead": 202417
+          "input": 34,
+          "output": 13962,
+          "cacheWrite": 161176,
+          "cacheRead": 1742407
+        },
+        "claude-opus-5-5": {
+          "input": 122,
+          "output": 40334,
+          "cacheWrite": 220399,
+          "cacheRead": 9950354
         }
       },
       "tools": {
-        "Bash": 5
+        "Bash": 58,
+        "ToolSearch": 4,
+        "mcp__plugin_supabase_supabase__list_projects": 1,
+        "mcp__plugin_supabase_supabase__execute_sql": 3,
+        "EnterWorktree": 1,
+        "Write": 4,
+        "Edit": 20,
+        "Read": 3,
+        "mcp__pinboard__update": 5,
+        "mcp__ccd_pr__get_status": 2
       },
-      "fileHashes": [],
-      "branchHashes": [
-        "322b0532ad86"
+      "fileHashes": [
+        "b0b607c5c386",
+        "a1d556b5400d",
+        "7a76a557031a",
+        "fbd9cef169cf",
+        "8f05a77413d1",
+        "0cfd9d3011cf",
+        "3526ae1319d8",
+        "4cca4f84134d",
+        "3dcccb2ce6b6",
+        "12484c5418b6"
       ],
-      "prCount": 0,
+      "branchHashes": [
+        "322b0532ad86",
+        "0d6e4079e367",
+        "4a627b1c494d",
+        "0392d7de57d5"
+      ],
+      "prCount": 1,
       "skills": {},
-      "archivedAt": "2026-11-09T18:44:22.382Z",
+      "archivedAt": "2026-12-03T13:11:49.739Z",
       "countedPerMessageId": true
     },
     "4ea5a860-072c-4306-8013-41737f8f0ce1": {
@@ -1179,7 +1213,7 @@
       ],
       "prCount": 21,
       "skills": {},
-      "archivedAt": "2026-11-09T18:44:22.382Z",
+      "archivedAt": "2026-12-03T13:11:49.739Z",
       "countedPerMessageId": true
     },
     "7df9be12-70d7-4b01-8245-c2e68deb81f2": {
@@ -2303,7 +2337,7 @@
         "design-review": 32,
         "anthropic-skills:schedule": 6
       },
-      "archivedAt": "2026-11-09T18:44:22.382Z",
+      "archivedAt": "2026-12-03T13:11:49.739Z",
       "countedPerMessageId": true
     },
     "fec13739-8cbd-49eb-8d69-9cb811c6e69c": {
@@ -2424,7 +2458,7 @@
       "skills": {
         "artifact-design": 7
       },
-      "archivedAt": "2026-11-09T18:44:22.382Z",
+      "archivedAt": "2026-12-03T13:11:49.739Z",
       "countedPerMessageId": true
     },
     "cd14c8a2-7be6-4351-9542-d1781c5e8c28": {
@@ -2793,7 +2827,7 @@
         "fewer-permission-prompts": 14,
         "superpowers:brainstorming": 20
       },
-      "archivedAt": "2026-11-09T18:44:22.382Z",
+      "archivedAt": "2026-12-03T13:11:49.739Z",
       "countedPerMessageId": true
     },
     "20d0dc34-23d7-4a03-ba49-f65dc5585ed5": {
@@ -2873,7 +2907,7 @@
       ],
       "prCount": 4,
       "skills": {},
-      "archivedAt": "2026-11-09T18:44:22.382Z",
+      "archivedAt": "2026-12-03T13:11:49.739Z",
       "countedPerMessageId": true
     },
     "532370c3-f98b-4593-9b70-35f90bea2f76": {
@@ -2939,7 +2973,7 @@
       ],
       "prCount": 3,
       "skills": {},
-      "archivedAt": "2026-11-09T18:44:22.382Z",
+      "archivedAt": "2026-12-03T13:11:49.739Z",
       "countedPerMessageId": true
     },
     "891613f5-32d1-4260-b807-811769066e89": {
@@ -3043,13 +3077,41 @@
         [
           1789844113013,
           1789844161714
+        ],
+        [
+          1795385867713,
+          1795386378693
+        ],
+        [
+          1795424485891,
+          1795426007988
+        ],
+        [
+          1795434859435,
+          1795434925519
+        ],
+        [
+          1795436214827,
+          1795436303094
+        ],
+        [
+          1795457862156,
+          1795458163604
+        ],
+        [
+          1795504923583,
+          1795505754376
+        ],
+        [
+          1795527081077,
+          1795527267375
         ]
       ],
       "projectKey": "git:d10143ad3128e919bef93e310937b12bbbb9a7ea",
       "projectName": "milk-me-not",
       "firstSeen": "2026-08-24T16:47:28.590Z",
-      "lastSeen": "2026-10-10T11:03:39.883Z",
-      "activeMs": 25332117,
+      "lastSeen": "2026-11-24T13:34:27.375Z",
+      "activeMs": 28838084,
       "days": [
         "2026-08-24",
         "2026-08-25",
@@ -3062,30 +3124,39 @@
         "2026-09-07",
         "2026-09-19",
         "2026-09-22",
-        "2026-10-10"
+        "2026-10-10",
+        "2026-11-22",
+        "2026-11-23",
+        "2026-11-24"
       ],
-      "prompts": 62,
-      "assistantMessages": 823,
-      "compactions": 2,
-      "apiErrors": 0,
+      "prompts": 92,
+      "assistantMessages": 1042,
+      "compactions": 4,
+      "apiErrors": 2,
       "webSearches": 0,
       "webFetches": 0,
       "totals": {
-        "input": 1646,
-        "output": 610580,
-        "cacheWrite": 7094146,
-        "cacheRead": 375467400
+        "input": 2082,
+        "output": 727058,
+        "cacheWrite": 8901012,
+        "cacheRead": 425718193
       },
       "byModel": {
         "claude-opus-5": {
-          "input": 1646,
-          "output": 610580,
-          "cacheWrite": 7094146,
-          "cacheRead": 375467400
+          "input": 2082,
+          "output": 727058,
+          "cacheWrite": 8901012,
+          "cacheRead": 425718193
+        },
+        "<synthetic>": {
+          "input": 0,
+          "output": 0,
+          "cacheWrite": 0,
+          "cacheRead": 0
         }
       },
       "tools": {
-        "Bash": 666,
+        "Bash": 808,
         "mcp__Claude_Browser__preview_start": 3,
         "mcp__Claude_Browser__resize_window": 1,
         "mcp__Claude_Browser__javascript_tool": 12,
@@ -3097,14 +3168,21 @@
         "mcp__Claude_Browser__find": 1,
         "mcp__Claude_Browser__read_page": 1,
         "Read": 2,
-        "Write": 40,
+        "Write": 59,
         "Edit": 15,
         "Skill": 1,
         "Artifact": 3,
-        "ToolSearch": 4,
-        "EnterWorktree": 2,
-        "ExitWorktree": 2,
-        "Monitor": 1
+        "ToolSearch": 10,
+        "EnterWorktree": 4,
+        "ExitWorktree": 5,
+        "Monitor": 1,
+        "mcp__pinboard__update": 6,
+        "PowerShell": 5,
+        "AskUserQuestion": 1,
+        "mcp__ccd_session_mgmt__list_sessions": 1,
+        "mcp__terminal__list_terminal_tabs": 1,
+        "mcp__ccd_session__start_session": 1,
+        "mcp__ccd_session_mgmt__archive_session": 2
       },
       "fileHashes": [
         "e00aedac8a1f",
@@ -3141,7 +3219,25 @@
         "885f67ca2b88",
         "9742a8df16e1",
         "3ec99b26d6e1",
-        "7b4ac4143a36"
+        "7b4ac4143a36",
+        "cd1377b22e41",
+        "a9f900656697",
+        "6ab4146cf5a0",
+        "7f6abf4aa360",
+        "2a0fa9191cc4",
+        "8240f1581ffa",
+        "f0412b5db5a6",
+        "7fc0ca5178c1",
+        "e047a2a252bf",
+        "c8e9eedd17a5",
+        "f32d17e95a1d",
+        "2c7d5dbc92b0",
+        "050951231710",
+        "5cff8ed97b23",
+        "505ba76f7db3",
+        "3cbbc398d918",
+        "6f78b5027524",
+        "8d4d3ce3a3fd"
       ],
       "branchHashes": [
         "42f23fb18340",
@@ -3185,13 +3281,17 @@
         "bc11eb19f004",
         "71ad22774a11",
         "95d2d9ae66ba",
-        "d22557e8b152"
+        "d22557e8b152",
+        "dfba6a6cb978",
+        "1f266e965a99",
+        "2e6dd5d391a7",
+        "ce905964e0fb"
       ],
-      "prCount": 33,
+      "prCount": 35,
       "skills": {
         "artifact-design": 9
       },
-      "archivedAt": "2026-11-09T18:44:22.382Z",
+      "archivedAt": "2026-12-03T13:11:49.739Z",
       "countedPerMessageId": true
     },
     "b9b623a2-a3dc-45ff-82fa-39b7814d8cc1": {
@@ -3337,7 +3437,7 @@
       ],
       "prCount": 4,
       "skills": {},
-      "archivedAt": "2026-11-09T18:44:22.382Z",
+      "archivedAt": "2026-12-03T13:11:49.739Z",
       "countedPerMessageId": true
     },
     "a237ebd5-63aa-4c72-bb77-ba67fd65338e": {
@@ -3444,7 +3544,7 @@
       "skills": {
         "artifact-design": 8
       },
-      "archivedAt": "2026-11-09T18:44:22.382Z",
+      "archivedAt": "2026-12-03T13:11:49.739Z",
       "countedPerMessageId": true
     },
     "aff661aa-1262-45bf-8e2c-b164ac504d7e": {
@@ -3651,7 +3751,7 @@
       "skills": {
         "artifact-design": 6
       },
-      "archivedAt": "2026-11-09T18:44:22.382Z",
+      "archivedAt": "2026-12-03T13:11:49.739Z",
       "countedPerMessageId": true
     },
     "83c6a6b1-f1f7-4ffc-9855-92148896bd18": {
@@ -3720,7 +3820,7 @@
       ],
       "prCount": 0,
       "skills": {},
-      "archivedAt": "2026-11-09T18:44:22.382Z",
+      "archivedAt": "2026-12-03T13:11:49.739Z",
       "countedPerMessageId": true
     },
     "1cd4ee7d-dd54-46d1-ac5d-0afd853b2c28": {
@@ -4465,7 +4565,7 @@
         "portfolio-updater": 28,
         "anthropic-skills:schedule": 5
       },
-      "archivedAt": "2026-11-09T18:44:22.382Z",
+      "archivedAt": "2026-12-03T13:11:49.739Z",
       "countedPerMessageId": true
     },
     "4b126088-313d-4807-a540-c5e6587a76b3": {
@@ -4602,7 +4702,7 @@
         "update-config": 8,
         "portfolio-updater": 13
       },
-      "archivedAt": "2026-11-09T18:44:22.382Z",
+      "archivedAt": "2026-12-03T13:11:49.739Z",
       "countedPerMessageId": true
     },
     "5e74701a-4f6c-4bcc-a661-3565856dd488": {
@@ -4657,7 +4757,7 @@
       ],
       "prCount": 1,
       "skills": {},
-      "archivedAt": "2026-11-09T18:44:22.382Z",
+      "archivedAt": "2026-12-03T13:11:49.739Z",
       "countedPerMessageId": true
     },
     "dd581ca4-8c9a-4a28-bb09-afbdf5abffa7": {
@@ -4748,7 +4848,7 @@
       "skills": {
         "portfolio-updater": 13
       },
-      "archivedAt": "2026-11-09T18:44:22.382Z",
+      "archivedAt": "2026-12-03T13:11:49.739Z",
       "countedPerMessageId": true
     },
     "3277207e-14fa-4158-b0cf-481e112c9ce2": {
@@ -4798,7 +4898,7 @@
       ],
       "prCount": 0,
       "skills": {},
-      "archivedAt": "2026-11-09T18:44:22.382Z",
+      "archivedAt": "2026-12-03T13:11:49.739Z",
       "countedPerMessageId": true
     },
     "1761c0bb-f948-40c6-9672-d36d28bce0e1": {
@@ -5066,7 +5166,7 @@
       ],
       "prCount": 2,
       "skills": {},
-      "archivedAt": "2026-11-09T18:44:22.382Z",
+      "archivedAt": "2026-12-03T13:11:49.739Z",
       "countedPerMessageId": true
     },
     "abe3aa8d-95eb-4d5c-81f3-0f887ffbeab3": {
@@ -5162,7 +5262,7 @@
       "skills": {
         "design-review": 25
       },
-      "archivedAt": "2026-11-09T18:44:22.382Z",
+      "archivedAt": "2026-12-03T13:11:49.739Z",
       "countedPerMessageId": true
     },
     "fffbe724-1f8a-4c9e-a7c1-78b5527ed368": {
@@ -5387,7 +5487,7 @@
       "skills": {
         "update-config": 11
       },
-      "archivedAt": "2026-11-09T18:44:22.382Z",
+      "archivedAt": "2026-12-03T13:11:49.739Z",
       "countedPerMessageId": true
     },
     "0fa8286b-401e-4f19-a892-ee669e413345": {
@@ -5438,7 +5538,7 @@
       ],
       "prCount": 0,
       "skills": {},
-      "archivedAt": "2026-11-09T18:44:22.382Z",
+      "archivedAt": "2026-12-03T13:11:49.739Z",
       "countedPerMessageId": true
     },
     "073513b9-1173-4516-890d-8d678193271e": {
@@ -5492,7 +5592,7 @@
       ],
       "prCount": 0,
       "skills": {},
-      "archivedAt": "2026-11-09T18:44:22.382Z",
+      "archivedAt": "2026-12-03T13:11:49.739Z",
       "countedPerMessageId": true
     },
     "20f5bccb-3fad-4542-a03e-8444d80a42a8": {
@@ -6386,7 +6486,7 @@
       ],
       "prCount": 2,
       "skills": {},
-      "archivedAt": "2026-11-09T18:44:22.382Z",
+      "archivedAt": "2026-12-03T13:11:49.739Z",
       "countedPerMessageId": true
     },
     "1f21928c-7c9e-4d5d-af94-4cbaafe8b942": {
@@ -6502,7 +6602,7 @@
       ],
       "prCount": 0,
       "skills": {},
-      "archivedAt": "2026-11-09T18:44:22.382Z",
+      "archivedAt": "2026-12-03T13:11:49.739Z",
       "countedPerMessageId": true
     },
     "0a4ea698-c773-47e2-ad8a-a4b8be4bc8be": {
@@ -6559,7 +6659,7 @@
       ],
       "prCount": 0,
       "skills": {},
-      "archivedAt": "2026-11-09T18:44:22.382Z",
+      "archivedAt": "2026-12-03T13:11:49.739Z",
       "countedPerMessageId": true
     },
     "21e08a44-586e-4148-a7cd-a3afec0098a3": {
@@ -6637,7 +6737,7 @@
         "artifact-design": 2,
         "artifact-diagramming": 14
       },
-      "archivedAt": "2026-11-09T18:44:22.382Z",
+      "archivedAt": "2026-12-03T13:11:49.739Z",
       "countedPerMessageId": true
     },
     "ec7d99af-5954-405a-950e-45843514e015": {
@@ -6685,54 +6785,68 @@
         [
           1789156641384,
           1789157579102
+        ],
+        [
+          1795629740936,
+          1795629986275
+        ],
+        [
+          1795631062936,
+          1795631092124
+        ],
+        [
+          1795679405984,
+          1795679433001
         ]
       ],
       "projectKey": "git:03ec58272d688d5ec274e839c02b1b71a62d30db",
       "projectName": "reijm-tuinaanleg",
       "firstSeen": "2026-09-02T17:52:32.076Z",
-      "lastSeen": "2026-09-11T20:12:59.102Z",
-      "activeMs": 17311401,
+      "lastSeen": "2026-11-26T07:50:33.001Z",
+      "activeMs": 17612945,
       "days": [
         "2026-09-02",
         "2026-09-04",
         "2026-09-06",
-        "2026-09-11"
+        "2026-09-11",
+        "2026-11-25",
+        "2026-11-26"
       ],
-      "prompts": 99,
-      "assistantMessages": 508,
-      "compactions": 0,
+      "prompts": 103,
+      "assistantMessages": 527,
+      "compactions": 2,
       "apiErrors": 0,
       "webSearches": 0,
       "webFetches": 0,
       "totals": {
-        "input": 1016,
-        "output": 383938,
-        "cacheWrite": 2716201,
-        "cacheRead": 197963008
+        "input": 1056,
+        "output": 395727,
+        "cacheWrite": 3499261,
+        "cacheRead": 211302736
       },
       "byModel": {
         "claude-opus-5": {
-          "input": 1016,
-          "output": 383938,
-          "cacheWrite": 2716201,
-          "cacheRead": 197963008
+          "input": 1056,
+          "output": 395727,
+          "cacheWrite": 3499261,
+          "cacheRead": 211302736
         }
       },
       "tools": {
-        "Bash": 286,
+        "Bash": 291,
         "Write": 6,
         "mcp__Claude_Browser__preview_start": 7,
-        "mcp__Claude_Browser__browser_batch": 32,
+        "mcp__Claude_Browser__browser_batch": 33,
         "mcp__Claude_Browser__find": 2,
         "Edit": 2,
-        "mcp__Claude_Browser__navigate": 10,
+        "mcp__Claude_Browser__navigate": 11,
         "mcp__Claude_Browser__computer": 7,
-        "mcp__Claude_Browser__javascript_tool": 18,
+        "mcp__Claude_Browser__javascript_tool": 20,
         "mcp__Claude_Browser__preview_logs": 1,
         "AskUserQuestion": 2,
         "Skill": 1,
-        "ToolSearch": 3,
-        "RemoteTrigger": 1,
+        "ToolSearch": 5,
+        "RemoteTrigger": 3,
         "Read": 2,
         "mcp__Claude_Browser__tabs_create": 2,
         "mcp__claude-in-chrome__list_connected_browsers": 1,
@@ -6741,7 +6855,8 @@
         "mcp__claude-in-chrome__tabs_close_mcp": 2,
         "mcp__Claude_Browser__get_page_text": 1,
         "mcp__Claude_Browser__read_page": 1,
-        "mcp__Claude_Browser__resize_window": 1
+        "mcp__Claude_Browser__resize_window": 1,
+        "mcp__pinboard__update": 2
       },
       "fileHashes": [
         "c1a1e4100b29",
@@ -6781,7 +6896,7 @@
       "skills": {
         "schedule": 7
       },
-      "archivedAt": "2026-11-09T18:44:22.382Z",
+      "archivedAt": "2026-12-03T13:11:49.739Z",
       "countedPerMessageId": true
     },
     "3e8bf833-e55a-4410-907d-d40115193df5": {
@@ -6970,7 +7085,7 @@
         "design": 38,
         "artifact-capabilities": 24
       },
-      "archivedAt": "2026-11-09T18:44:22.382Z",
+      "archivedAt": "2026-12-03T13:11:49.739Z",
       "countedPerMessageId": true
     },
     "5d34c0b8-24aa-4b77-bbfb-2e2376bad5cc": {
@@ -7037,7 +7152,7 @@
       ],
       "prCount": 1,
       "skills": {},
-      "archivedAt": "2026-11-09T18:44:22.382Z",
+      "archivedAt": "2026-12-03T13:11:49.739Z",
       "countedPerMessageId": true
     },
     "e5992e69-51b4-4798-b519-eb55f3e85728": {
@@ -7102,7 +7217,7 @@
       ],
       "prCount": 0,
       "skills": {},
-      "archivedAt": "2026-11-09T18:44:22.382Z",
+      "archivedAt": "2026-12-03T13:11:49.739Z",
       "countedPerMessageId": true
     },
     "406c30e2-1dea-48ec-818e-b9e36f3bddf4": {
@@ -7151,7 +7266,7 @@
       ],
       "prCount": 0,
       "skills": {},
-      "archivedAt": "2026-11-09T18:44:22.382Z",
+      "archivedAt": "2026-12-03T13:11:49.739Z",
       "countedPerMessageId": true
     },
     "464a93f8-8d84-41d1-bf71-13e4317269ec": {
@@ -7221,7 +7336,7 @@
       "skills": {
         "anthropic-skills:pptx": 66
       },
-      "archivedAt": "2026-11-09T18:44:22.382Z",
+      "archivedAt": "2026-12-03T13:11:49.739Z",
       "countedPerMessageId": true
     },
     "5ceb8c07-e1e5-4bfb-b578-622b48877622": {
@@ -7296,7 +7411,7 @@
       "skills": {
         "commit-commands:clean_gone": 26
       },
-      "archivedAt": "2026-11-09T18:44:22.382Z",
+      "archivedAt": "2026-12-03T13:11:49.739Z",
       "countedPerMessageId": true
     },
     "2bd84b7a-a4ad-40d0-90dc-e282301d1c6f": {
@@ -7393,7 +7508,7 @@
       ],
       "prCount": 9,
       "skills": {},
-      "archivedAt": "2026-11-09T18:44:22.382Z",
+      "archivedAt": "2026-12-03T13:11:49.739Z",
       "countedPerMessageId": true
     },
     "2ded331b-13da-4972-9b51-af36f4146a5e": {
@@ -7904,7 +8019,7 @@
       ],
       "prCount": 0,
       "skills": {},
-      "archivedAt": "2026-11-09T18:44:22.382Z",
+      "archivedAt": "2026-12-03T13:11:49.739Z",
       "countedPerMessageId": true
     },
     "4e872b75-fd56-4772-84bb-117fe14559b8": {
@@ -8131,7 +8246,7 @@
         "superpowers:brainstorming": 2,
         "portfolio-updater": 6
       },
-      "archivedAt": "2026-11-09T18:44:22.382Z",
+      "archivedAt": "2026-12-03T13:11:49.739Z",
       "countedPerMessageId": true
     },
     "14b09baa-d9b5-444d-832c-4f0f3b073cbd": {
@@ -8217,7 +8332,7 @@
       ],
       "prCount": 4,
       "skills": {},
-      "archivedAt": "2026-11-09T18:44:22.382Z",
+      "archivedAt": "2026-12-03T13:11:49.739Z",
       "countedPerMessageId": true
     },
     "36799661-295e-4f1c-916a-a78871491cc2": {
@@ -8297,7 +8412,7 @@
       ],
       "prCount": 1,
       "skills": {},
-      "archivedAt": "2026-11-09T18:44:22.382Z",
+      "archivedAt": "2026-12-03T13:11:49.739Z",
       "countedPerMessageId": true
     },
     "b2ff9990-ad86-43bc-89d9-ffedbed8ec84": {
@@ -8335,7 +8450,7 @@
       ],
       "prCount": 0,
       "skills": {},
-      "archivedAt": "2026-11-09T18:44:22.382Z",
+      "archivedAt": "2026-12-03T13:11:49.739Z",
       "countedPerMessageId": true
     },
     "ce04b235-62c0-4a3e-aec2-fdac1c13132c": {
@@ -8351,50 +8466,77 @@
         [
           1791780552495,
           1791780552531
+        ],
+        [
+          1795368370247,
+          1795368419730
+        ],
+        [
+          1795380126393,
+          1795380462390
+        ],
+        [
+          1795385789417,
+          1795386240609
+        ],
+        [
+          1795424871562,
+          1795426036868
+        ],
+        [
+          1795435086086,
+          1795436002391
         ]
       ],
       "projectKey": "git:d10143ad3128e919bef93e310937b12bbbb9a7ea",
       "projectName": "milk-me-not",
       "firstSeen": "2026-10-11T15:37:19.370Z",
-      "lastSeen": "2026-10-12T04:49:12.531Z",
-      "activeMs": 2397645,
+      "lastSeen": "2026-11-23T12:13:22.391Z",
+      "activeMs": 5315928,
       "days": [
         "2026-10-11",
-        "2026-10-12"
+        "2026-10-12",
+        "2026-11-22",
+        "2026-11-23"
       ],
-      "prompts": 20,
-      "assistantMessages": 95,
-      "compactions": 0,
+      "prompts": 42,
+      "assistantMessages": 230,
+      "compactions": 2,
       "apiErrors": 0,
       "webSearches": 0,
       "webFetches": 0,
       "totals": {
-        "input": 226,
-        "output": 37674,
-        "cacheWrite": 178699,
-        "cacheRead": 17190113
+        "input": 540,
+        "output": 84205,
+        "cacheWrite": 1156684,
+        "cacheRead": 39763798
       },
       "byModel": {
         "claude-opus-5-5": {
-          "input": 226,
-          "output": 37674,
-          "cacheWrite": 178699,
-          "cacheRead": 17190113
+          "input": 540,
+          "output": 84205,
+          "cacheWrite": 1156684,
+          "cacheRead": 39763798
         }
       },
       "tools": {
-        "Bash": 57,
+        "Bash": 155,
         "Grep": 3,
-        "Read": 7,
-        "ToolSearch": 5,
+        "Read": 9,
+        "ToolSearch": 9,
         "WebFetch": 3,
-        "mcp__pinboard__update": 6,
-        "EnterWorktree": 1,
-        "Edit": 6,
-        "mcp__ccd_pr__get_status": 2,
+        "mcp__pinboard__update": 13,
+        "EnterWorktree": 4,
+        "Edit": 9,
+        "mcp__ccd_pr__get_status": 5,
         "mcp__ccd_session__spawn_task": 1,
-        "mcp__ccd_session__dismiss_task": 1,
-        "ExitWorktree": 1
+        "mcp__ccd_session__dismiss_task": 2,
+        "ExitWorktree": 5,
+        "mcp__ccd_session__start_session": 1,
+        "Write": 4,
+        "mcp__ccd_session_mgmt__search_session_transcripts": 1,
+        "mcp__ccd_session_mgmt__list_sessions": 1,
+        "mcp__ccd_session_mgmt__archive_session": 2
       },
       "fileHashes": [
         "35fb9d11b4a4",
@@ -8404,16 +8546,25 @@
         "0f83dac2a587",
         "8b94e9765f9e",
         "124739fcf782",
-        "b54b7a3c8a48"
+        "b54b7a3c8a48",
+        "a8c544bf24f4",
+        "2ca3515e5760",
+        "78ee75c75af1",
+        "896588e0147d",
+        "84db3771ebd1",
+        "dee981acbe81"
       ],
       "branchHashes": [
         "0d6e4079e367",
         "d3c6a09ed50e",
-        "c0442661fbba"
+        "c0442661fbba",
+        "34861770ec6d",
+        "7dbfd11f217f",
+        "1d8bd027cc79"
       ],
-      "prCount": 3,
+      "prCount": 7,
       "skills": {},
-      "archivedAt": "2026-11-09T18:44:22.382Z",
+      "archivedAt": "2026-12-03T13:11:49.739Z",
       "countedPerMessageId": true
     },
     "17130d0d-6179-4229-886a-635607d1e5d5": {
@@ -8468,7 +8619,7 @@
       ],
       "prCount": 0,
       "skills": {},
-      "archivedAt": "2026-11-09T18:44:22.382Z",
+      "archivedAt": "2026-12-03T13:11:49.739Z",
       "countedPerMessageId": true
     },
     "56531418-cd3d-4601-b8d4-bee648212e3d": {
@@ -8522,7 +8673,7 @@
       ],
       "prCount": 0,
       "skills": {},
-      "archivedAt": "2026-11-09T18:44:22.382Z",
+      "archivedAt": "2026-12-03T13:11:49.739Z",
       "countedPerMessageId": true
     },
     "59d42671-6e74-4314-bcbd-b84c58e130f0": {
@@ -8579,7 +8730,7 @@
       ],
       "prCount": 0,
       "skills": {},
-      "archivedAt": "2026-11-09T18:44:22.382Z",
+      "archivedAt": "2026-12-03T13:11:49.739Z",
       "countedPerMessageId": true
     },
     "81e0db87-f0ed-4fc9-a2d2-ecce8ef14463": {
@@ -8631,7 +8782,7 @@
       ],
       "prCount": 0,
       "skills": {},
-      "archivedAt": "2026-11-09T18:44:22.382Z",
+      "archivedAt": "2026-12-03T13:11:49.739Z",
       "countedPerMessageId": true
     },
     "878702c2-8dd5-42a5-9b33-76df235ef1e0": {
@@ -8686,7 +8837,7 @@
       ],
       "prCount": 0,
       "skills": {},
-      "archivedAt": "2026-11-09T18:44:22.382Z",
+      "archivedAt": "2026-12-03T13:11:49.739Z",
       "countedPerMessageId": true
     },
     "2c25ba55-4bfe-4011-9624-2c0b683996c7": {
@@ -8733,7 +8884,7 @@
       ],
       "prCount": 0,
       "skills": {},
-      "archivedAt": "2026-11-09T18:44:22.382Z",
+      "archivedAt": "2026-12-03T13:11:49.739Z",
       "countedPerMessageId": true
     },
     "37b6f458-c252-4c33-94b9-dc8e0673cd6a": {
@@ -8780,7 +8931,7 @@
       ],
       "prCount": 0,
       "skills": {},
-      "archivedAt": "2026-11-09T18:44:22.382Z",
+      "archivedAt": "2026-12-03T13:11:49.739Z",
       "countedPerMessageId": true
     },
     "9f90d5dd-b901-4684-a5a7-01dc68766470": {
@@ -8846,7 +8997,7 @@
       ],
       "prCount": 1,
       "skills": {},
-      "archivedAt": "2026-11-09T18:44:22.382Z",
+      "archivedAt": "2026-12-03T13:11:49.739Z",
       "countedPerMessageId": true
     },
     "ffc1b0b5-add2-4125-b4b4-a6ca11e71e6f": {
@@ -8894,7 +9045,7 @@
       ],
       "prCount": 0,
       "skills": {},
-      "archivedAt": "2026-11-09T18:44:22.382Z",
+      "archivedAt": "2026-12-03T13:11:49.739Z",
       "countedPerMessageId": true
     },
     "350a144a-14b2-42bf-bb11-783fa15dec77": {
@@ -8947,7 +9098,7 @@
       ],
       "prCount": 1,
       "skills": {},
-      "archivedAt": "2026-11-09T18:44:22.382Z",
+      "archivedAt": "2026-12-03T13:11:49.739Z",
       "countedPerMessageId": true
     },
     "663b4a46-464c-41cc-a3cb-bf44602f848f": {
@@ -8994,7 +9145,7 @@
       ],
       "prCount": 0,
       "skills": {},
-      "archivedAt": "2026-11-09T18:44:22.382Z",
+      "archivedAt": "2026-12-03T13:11:49.739Z",
       "countedPerMessageId": true
     },
     "d1bf91d1-9b59-4223-acf9-735dfc0a196b": {
@@ -9006,40 +9157,53 @@
         [
           1793992445736,
           1793992445746
+        ],
+        [
+          1794251391440,
+          1794251428273
         ]
       ],
       "projectKey": "git:d31ecebdae6a82965f89edfb16d2c1be0f710c01",
       "projectName": "peter-and-co",
       "firstSeen": "2026-11-01T09:01:20.280Z",
-      "lastSeen": "2026-11-06T19:14:05.746Z",
-      "activeMs": 17285,
+      "lastSeen": "2026-11-09T19:10:28.273Z",
+      "activeMs": 54118,
       "days": [
         "2026-11-01",
-        "2026-11-06"
+        "2026-11-06",
+        "2026-11-09"
       ],
-      "prompts": 1,
-      "assistantMessages": 2,
+      "prompts": 2,
+      "assistantMessages": 7,
       "compactions": 0,
       "apiErrors": 0,
       "webSearches": 0,
       "webFetches": 0,
       "totals": {
-        "input": 4,
-        "output": 1027,
-        "cacheWrite": 94965,
-        "cacheRead": 93976
+        "input": 16,
+        "output": 2097,
+        "cacheWrite": 198005,
+        "cacheRead": 400459
       },
       "byModel": {
         "claude-opus-5-5": {
-          "input": 4,
-          "output": 1027,
-          "cacheWrite": 94965,
-          "cacheRead": 93976
+          "input": 16,
+          "output": 2097,
+          "cacheWrite": 198005,
+          "cacheRead": 400459
+        },
+        "<synthetic>": {
+          "input": 0,
+          "output": 0,
+          "cacheWrite": 0,
+          "cacheRead": 0
         }
       },
       "tools": {
         "mcp__ccd_turn__update_plan": 1,
-        "PowerShell": 2
+        "PowerShell": 2,
+        "ToolSearch": 1,
+        "mcp__pinboard__update": 1
       },
       "fileHashes": [],
       "branchHashes": [
@@ -9047,7 +9211,7 @@
       ],
       "prCount": 0,
       "skills": {},
-      "archivedAt": "2026-11-09T18:44:22.382Z",
+      "archivedAt": "2026-12-03T13:11:49.739Z",
       "countedPerMessageId": true
     },
     "1775262c-42f6-4c65-a97d-6a0cac2c1c81": {
@@ -9078,36 +9242,36 @@
         ],
         [
           1794249618374,
-          1794249861654
+          1794250090466
         ]
       ],
       "projectKey": "git:d31ecebdae6a82965f89edfb16d2c1be0f710c01",
       "projectName": "peter-and-co",
       "firstSeen": "2026-11-08T16:36:33.899Z",
-      "lastSeen": "2026-11-09T18:44:21.654Z",
-      "activeMs": 2013424,
+      "lastSeen": "2026-11-09T18:48:10.466Z",
+      "activeMs": 2242236,
       "days": [
         "2026-11-08",
         "2026-11-09"
       ],
-      "prompts": 14,
-      "assistantMessages": 143,
+      "prompts": 16,
+      "assistantMessages": 155,
       "compactions": 0,
       "apiErrors": 2,
       "webSearches": 0,
       "webFetches": 0,
       "totals": {
-        "input": 326,
-        "output": 56811,
-        "cacheWrite": 592983,
-        "cacheRead": 22403682
+        "input": 354,
+        "output": 61825,
+        "cacheWrite": 602129,
+        "cacheRead": 25344860
       },
       "byModel": {
         "claude-opus-5-5": {
-          "input": 322,
-          "output": 55330,
-          "cacheWrite": 572113,
-          "cacheRead": 22398698
+          "input": 350,
+          "output": 60344,
+          "cacheWrite": 581259,
+          "cacheRead": 25339876
         },
         "<synthetic>": {
           "input": 0,
@@ -9123,9 +9287,9 @@
         }
       },
       "tools": {
-        "mcp__ccd_turn__update_plan": 17,
-        "Bash": 67,
-        "mcp__ccd_turn__wrap_up": 13,
+        "mcp__ccd_turn__update_plan": 19,
+        "Bash": 74,
+        "mcp__ccd_turn__wrap_up": 15,
         "ToolSearch": 5,
         "mcp__ccd_pr__get_status": 1,
         "mcp__Claude_Browser__browser_batch": 20,
@@ -9147,9 +9311,9 @@
       "branchHashes": [
         "0d6e4079e367"
       ],
-      "prCount": 5,
+      "prCount": 6,
       "skills": {},
-      "archivedAt": "2026-11-09T18:44:22.382Z",
+      "archivedAt": "2026-12-03T13:11:49.739Z",
       "countedPerMessageId": true
     },
     "3aecc396-f1ea-44a6-8164-63ce4566f983": {
@@ -9208,7 +9372,7 @@
       ],
       "prCount": 0,
       "skills": {},
-      "archivedAt": "2026-11-09T18:44:22.382Z",
+      "archivedAt": "2026-12-03T13:11:49.739Z",
       "countedPerMessageId": true
     },
     "3c2d6916-9812-4a00-b76b-f8ddf0742b5f": {
@@ -9293,7 +9457,7 @@
       "skills": {
         "anthropic-skills:built-in-browser": 144
       },
-      "archivedAt": "2026-11-09T18:44:22.382Z",
+      "archivedAt": "2026-12-03T13:11:49.739Z",
       "countedPerMessageId": true
     },
     "95fb084d-e44b-44e2-923b-1072d134cb04": {
@@ -9359,7 +9523,7 @@
       ],
       "prCount": 0,
       "skills": {},
-      "archivedAt": "2026-11-09T18:44:22.382Z",
+      "archivedAt": "2026-12-03T13:11:49.739Z",
       "countedPerMessageId": true
     },
     "b951f835-1660-4426-bc23-eceb5657fe16": {
@@ -9367,34 +9531,44 @@
         [
           1794246830900,
           1794248295608
+        ],
+        [
+          1794249895904,
+          1794250047155
         ]
       ],
       "projectKey": "git:789de69d34c32747b0d8a13dea61f13c0d41e2d2",
       "projectName": "couch-launcher",
       "firstSeen": "2026-11-09T17:53:50.900Z",
-      "lastSeen": "2026-11-09T18:18:15.608Z",
-      "activeMs": 1464708,
+      "lastSeen": "2026-11-09T18:47:27.155Z",
+      "activeMs": 1615959,
       "days": [
         "2026-11-09"
       ],
-      "prompts": 7,
-      "assistantMessages": 46,
+      "prompts": 9,
+      "assistantMessages": 52,
       "compactions": 0,
       "apiErrors": 0,
       "webSearches": 0,
       "webFetches": 0,
       "totals": {
-        "input": 128,
-        "output": 27668,
-        "cacheWrite": 74822,
-        "cacheRead": 5001626
+        "input": 146,
+        "output": 30722,
+        "cacheWrite": 96196,
+        "cacheRead": 5533896
       },
       "byModel": {
         "claude-opus-5-5": {
-          "input": 128,
-          "output": 27668,
-          "cacheWrite": 74822,
-          "cacheRead": 5001626
+          "input": 142,
+          "output": 29331,
+          "cacheWrite": 79780,
+          "cacheRead": 5526554
+        },
+        "claude-haiku-5-5": {
+          "input": 4,
+          "output": 1391,
+          "cacheWrite": 16416,
+          "cacheRead": 7342
         }
       },
       "tools": {
@@ -9402,7 +9576,10 @@
         "Bash": 33,
         "mcp__ccd_turn__wrap_up": 5,
         "mcp__ccd_turn__update_plan": 3,
-        "Edit": 2
+        "Edit": 3,
+        "Agent": 1,
+        "WebFetch": 1,
+        "SubagentHandback": 1
       },
       "fileHashes": [
         "8b8432c64349",
@@ -9413,7 +9590,2777 @@
       ],
       "prCount": 0,
       "skills": {},
-      "archivedAt": "2026-11-09T18:44:22.382Z",
+      "archivedAt": "2026-12-03T13:11:49.739Z",
+      "countedPerMessageId": true
+    },
+    "2314c94e-1504-4b47-aa37-fb0b0054fa7c": {
+      "intervals": [
+        [
+          1795682240259,
+          1795682419459
+        ],
+        [
+          1795683318140,
+          1795683323136
+        ],
+        [
+          1795683926121,
+          1795683943484
+        ]
+      ],
+      "projectKey": "git:789de69d34c32747b0d8a13dea61f13c0d41e2d2",
+      "projectName": "couch-launcher",
+      "firstSeen": "2026-11-26T08:37:20.259Z",
+      "lastSeen": "2026-11-26T09:05:43.484Z",
+      "activeMs": 201559,
+      "days": [
+        "2026-11-26"
+      ],
+      "prompts": 6,
+      "assistantMessages": 35,
+      "compactions": 0,
+      "apiErrors": 0,
+      "webSearches": 0,
+      "webFetches": 0,
+      "totals": {
+        "input": 92,
+        "output": 8509,
+        "cacheWrite": 94456,
+        "cacheRead": 4290538
+      },
+      "byModel": {
+        "claude-opus-5-5": {
+          "input": 92,
+          "output": 8509,
+          "cacheWrite": 94456,
+          "cacheRead": 4290538
+        }
+      },
+      "tools": {
+        "mcp__ccd_turn__update_plan": 5,
+        "Bash": 12,
+        "Read": 4,
+        "Edit": 1,
+        "mcp__ccd_turn__wrap_up": 2,
+        "ToolSearch": 4,
+        "mcp__pinboard__update": 4,
+        "mcp__ccd_pr__get_status": 1,
+        "mcp__ccd_session__start_session": 1,
+        "mcp__ccd_session_mgmt__archive_session": 2
+      },
+      "fileHashes": [
+        "279884db5d1e",
+        "a39e5d1f3d56",
+        "36d89e93af67",
+        "2ceddcf73063",
+        "d676651101be"
+      ],
+      "branchHashes": [
+        "0d6e4079e367",
+        "f9e172635b94"
+      ],
+      "prCount": 1,
+      "skills": {},
+      "archivedAt": "2026-12-03T13:11:49.739Z",
+      "countedPerMessageId": true
+    },
+    "793dff2c-c6bb-4c7b-bd02-1a8ecaf4dcb9": {
+      "intervals": [
+        [
+          1795516359250,
+          1795517961102
+        ]
+      ],
+      "projectKey": "git:789de69d34c32747b0d8a13dea61f13c0d41e2d2",
+      "projectName": "couch-launcher",
+      "firstSeen": "2026-11-24T10:32:39.250Z",
+      "lastSeen": "2026-11-24T10:59:21.102Z",
+      "activeMs": 1601852,
+      "days": [
+        "2026-11-24"
+      ],
+      "prompts": 12,
+      "assistantMessages": 66,
+      "compactions": 0,
+      "apiErrors": 0,
+      "webSearches": 0,
+      "webFetches": 0,
+      "totals": {
+        "input": 160,
+        "output": 20341,
+        "cacheWrite": 143095,
+        "cacheRead": 7931643
+      },
+      "byModel": {
+        "claude-opus-5-5": {
+          "input": 160,
+          "output": 20341,
+          "cacheWrite": 143095,
+          "cacheRead": 7931643
+        }
+      },
+      "tools": {
+        "mcp__ccd_turn__update_plan": 10,
+        "Bash": 29,
+        "mcp__ccd_turn__wrap_up": 10,
+        "ToolSearch": 1,
+        "mcp__pinboard__update": 11,
+        "Read": 6,
+        "Edit": 1
+      },
+      "fileHashes": [
+        "05650a6bfe0d",
+        "6cccb0b22597",
+        "a39e5d1f3d56",
+        "2963efea8130",
+        "47ccf4b78601"
+      ],
+      "branchHashes": [
+        "0d6e4079e367",
+        "44aeb6721182",
+        "2ed0c897e4e0"
+      ],
+      "prCount": 2,
+      "skills": {},
+      "archivedAt": "2026-12-03T13:11:49.739Z",
+      "countedPerMessageId": true
+    },
+    "9059d2cb-548d-4ce1-8b03-eb45bef1d8ba": {
+      "intervals": [
+        [
+          1794677296790,
+          1794677485660
+        ],
+        [
+          1794744449771,
+          1794744456006
+        ],
+        [
+          1794760377440,
+          1794760390704
+        ],
+        [
+          1794763784167,
+          1794763859241
+        ]
+      ],
+      "projectKey": "git:789de69d34c32747b0d8a13dea61f13c0d41e2d2",
+      "projectName": "couch-launcher",
+      "firstSeen": "2026-11-14T17:28:16.790Z",
+      "lastSeen": "2026-11-15T17:30:59.241Z",
+      "activeMs": 283443,
+      "days": [
+        "2026-11-14",
+        "2026-11-15"
+      ],
+      "prompts": 6,
+      "assistantMessages": 28,
+      "compactions": 0,
+      "apiErrors": 0,
+      "webSearches": 0,
+      "webFetches": 0,
+      "totals": {
+        "input": 62,
+        "output": 9409,
+        "cacheWrite": 361722,
+        "cacheRead": 2778651
+      },
+      "byModel": {
+        "claude-fable-5-2": {
+          "input": 62,
+          "output": 9409,
+          "cacheWrite": 361722,
+          "cacheRead": 2778651
+        }
+      },
+      "tools": {
+        "Grep": 1,
+        "mcp__ccd_turn__update_plan": 4,
+        "Read": 7,
+        "Bash": 10,
+        "mcp__ccd_turn__wrap_up": 5,
+        "SendUserFile": 1,
+        "ToolSearch": 1,
+        "mcp__ccd_session_mgmt__archive_session": 2
+      },
+      "fileHashes": [
+        "05650a6bfe0d",
+        "aa8a8e2b3538",
+        "c1a250d030b2",
+        "296852ef1500",
+        "2ceddcf73063",
+        "c80a238a720b"
+      ],
+      "branchHashes": [
+        "0d6e4079e367"
+      ],
+      "prCount": 0,
+      "skills": {},
+      "archivedAt": "2026-12-03T13:11:49.739Z",
+      "countedPerMessageId": true
+    },
+    "9cfeab54-c490-44ef-8417-d6b02f1d3c9a": {
+      "intervals": [
+        [
+          1795682418900,
+          1795683923936
+        ]
+      ],
+      "projectKey": "git:789de69d34c32747b0d8a13dea61f13c0d41e2d2",
+      "projectName": "couch-launcher",
+      "firstSeen": "2026-11-26T08:40:18.900Z",
+      "lastSeen": "2026-11-26T09:05:23.936Z",
+      "activeMs": 1505036,
+      "days": [
+        "2026-11-26"
+      ],
+      "prompts": 3,
+      "assistantMessages": 23,
+      "compactions": 0,
+      "apiErrors": 0,
+      "webSearches": 0,
+      "webFetches": 0,
+      "totals": {
+        "input": 64,
+        "output": 18878,
+        "cacheWrite": 152247,
+        "cacheRead": 3180235
+      },
+      "byModel": {
+        "claude-sonnet-5-5": {
+          "input": 64,
+          "output": 18878,
+          "cacheWrite": 152247,
+          "cacheRead": 3180235
+        }
+      },
+      "tools": {
+        "mcp__ccd_turn__update_plan": 3,
+        "Bash": 14,
+        "mcp__ccd_turn__wrap_up": 1,
+        "mcp__pinboard__update": 3,
+        "ToolSearch": 2,
+        "mcp__ccd_session_mgmt__archive_session": 2
+      },
+      "fileHashes": [],
+      "branchHashes": [
+        "f9e172635b94"
+      ],
+      "prCount": 0,
+      "skills": {},
+      "archivedAt": "2026-12-03T13:11:49.739Z",
+      "countedPerMessageId": true
+    },
+    "09d829d2-063c-46c0-a4d4-8a24ce3b5fcf": {
+      "intervals": [
+        [
+          1795701155541,
+          1795701207739
+        ]
+      ],
+      "projectKey": "git:d10143ad3128e919bef93e310937b12bbbb9a7ea",
+      "projectName": "milk-me-not",
+      "firstSeen": "2026-11-26T13:52:35.541Z",
+      "lastSeen": "2026-11-26T13:53:27.739Z",
+      "activeMs": 52198,
+      "days": [
+        "2026-11-26"
+      ],
+      "prompts": 2,
+      "assistantMessages": 5,
+      "compactions": 0,
+      "apiErrors": 0,
+      "webSearches": 0,
+      "webFetches": 0,
+      "totals": {
+        "input": 12,
+        "output": 1438,
+        "cacheWrite": 55547,
+        "cacheRead": 485126
+      },
+      "byModel": {
+        "claude-opus-5-5": {
+          "input": 12,
+          "output": 1438,
+          "cacheWrite": 55547,
+          "cacheRead": 485126
+        }
+      },
+      "tools": {
+        "Glob": 1,
+        "Grep": 2
+      },
+      "fileHashes": [],
+      "branchHashes": [
+        "0d6e4079e367"
+      ],
+      "prCount": 0,
+      "skills": {},
+      "archivedAt": "2026-12-03T13:11:49.739Z",
+      "countedPerMessageId": true
+    },
+    "2ed5a9a4-2798-41c7-9392-d1cb3b13c6f2": {
+      "intervals": [
+        [
+          1796027225234,
+          1796027504821
+        ]
+      ],
+      "projectKey": "git:d10143ad3128e919bef93e310937b12bbbb9a7ea",
+      "projectName": "milk-me-not",
+      "firstSeen": "2026-11-30T08:27:05.234Z",
+      "lastSeen": "2026-11-30T08:31:44.821Z",
+      "activeMs": 279587,
+      "days": [
+        "2026-11-30"
+      ],
+      "prompts": 4,
+      "assistantMessages": 30,
+      "compactions": 0,
+      "apiErrors": 0,
+      "webSearches": 0,
+      "webFetches": 0,
+      "totals": {
+        "input": 80,
+        "output": 10383,
+        "cacheWrite": 82831,
+        "cacheRead": 3747659
+      },
+      "byModel": {
+        "claude-opus-5-5": {
+          "input": 80,
+          "output": 10383,
+          "cacheWrite": 82831,
+          "cacheRead": 3747659
+        }
+      },
+      "tools": {
+        "mcp__ccd_turn__update_plan": 4,
+        "Read": 1,
+        "Bash": 11,
+        "mcp__ccd_turn__wrap_up": 5,
+        "ToolSearch": 3,
+        "mcp__ccd_session__start_session": 2,
+        "mcp__pinboard__update": 4,
+        "mcp__ccd_session_mgmt__archive_session": 2
+      },
+      "fileHashes": [
+        "a7b08accffcf"
+      ],
+      "branchHashes": [
+        "0d6e4079e367"
+      ],
+      "prCount": 0,
+      "skills": {},
+      "archivedAt": "2026-12-03T13:11:49.739Z",
+      "countedPerMessageId": true
+    },
+    "3de06bf0-c35e-4410-aab5-913621ec2a44": {
+      "intervals": [
+        [
+          1795703358029,
+          1795705091434
+        ]
+      ],
+      "projectKey": "git:d10143ad3128e919bef93e310937b12bbbb9a7ea",
+      "projectName": "milk-me-not",
+      "firstSeen": "2026-11-26T14:29:18.029Z",
+      "lastSeen": "2026-11-26T14:58:11.434Z",
+      "activeMs": 1733405,
+      "days": [
+        "2026-11-26"
+      ],
+      "prompts": 4,
+      "assistantMessages": 131,
+      "compactions": 0,
+      "apiErrors": 0,
+      "webSearches": 0,
+      "webFetches": 0,
+      "totals": {
+        "input": 266,
+        "output": 72556,
+        "cacheWrite": 240098,
+        "cacheRead": 22630256
+      },
+      "byModel": {
+        "claude-opus-5": {
+          "input": 266,
+          "output": 72556,
+          "cacheWrite": 240098,
+          "cacheRead": 22630256
+        }
+      },
+      "tools": {
+        "Bash": 89,
+        "ToolSearch": 5,
+        "mcp__plugin_supabase_supabase__get_publishable_keys": 2,
+        "EnterWorktree": 1,
+        "mcp__plugin_supabase_supabase__list_edge_functions": 1,
+        "Write": 4,
+        "Read": 5,
+        "Edit": 11,
+        "mcp__Claude_Browser__preview_start": 1,
+        "mcp__Claude_Browser__get_page_text": 2,
+        "mcp__Claude_Browser__browser_batch": 8,
+        "mcp__Claude_Browser__read_network_requests": 1,
+        "mcp__Claude_Browser__javascript_tool": 6,
+        "mcp__claude-in-chrome__tabs_context_mcp": 2,
+        "mcp__Claude_Browser__find": 2,
+        "mcp__ccd_pr__get_status": 2,
+        "mcp__ccd_session__start_session": 3,
+        "mcp__ccd_session__dismiss_task": 1,
+        "mcp__Claude_Browser__navigate": 1,
+        "mcp__Claude_Browser__read_console_messages": 1,
+        "mcp__plugin_supabase_supabase__search_docs": 1
+      },
+      "fileHashes": [
+        "031cc12bb120",
+        "644bb86dfabd",
+        "7371eb625c2e",
+        "7f8cd31b0cd9",
+        "c5437ce6418c",
+        "d306ccf3e158",
+        "d0116b180cb8",
+        "9a1636b0d396",
+        "160e7658f30b"
+      ],
+      "branchHashes": [
+        "0d6e4079e367",
+        "969ce92e7c2d"
+      ],
+      "prCount": 1,
+      "skills": {},
+      "archivedAt": "2026-12-03T13:11:49.739Z",
+      "countedPerMessageId": true
+    },
+    "9260560f-3a45-4466-89bf-0ce3263876fb": {
+      "intervals": [
+        [
+          1795723621596,
+          1795723883527
+        ],
+        [
+          1795726732447,
+          1795726954779
+        ]
+      ],
+      "projectKey": "git:d10143ad3128e919bef93e310937b12bbbb9a7ea",
+      "projectName": "milk-me-not",
+      "firstSeen": "2026-11-26T20:07:01.596Z",
+      "lastSeen": "2026-11-26T21:02:34.779Z",
+      "activeMs": 484263,
+      "days": [
+        "2026-11-26"
+      ],
+      "prompts": 5,
+      "assistantMessages": 30,
+      "compactions": 0,
+      "apiErrors": 0,
+      "webSearches": 0,
+      "webFetches": 0,
+      "totals": {
+        "input": 78,
+        "output": 12197,
+        "cacheWrite": 85585,
+        "cacheRead": 3667861
+      },
+      "byModel": {
+        "claude-opus-5-5": {
+          "input": 78,
+          "output": 12197,
+          "cacheWrite": 85585,
+          "cacheRead": 3667861
+        }
+      },
+      "tools": {
+        "mcp__ccd_turn__update_plan": 4,
+        "Bash": 10,
+        "mcp__ccd_turn__wrap_up": 4,
+        "ToolSearch": 3,
+        "mcp__pinboard__update": 4,
+        "Grep": 1,
+        "mcp__ccd_session__start_session": 1,
+        "mcp__ccd_session_mgmt__archive_session": 2
+      },
+      "fileHashes": [],
+      "branchHashes": [
+        "0d6e4079e367"
+      ],
+      "prCount": 0,
+      "skills": {},
+      "archivedAt": "2026-12-03T13:11:49.739Z",
+      "countedPerMessageId": true
+    },
+    "9eba2dd7-909c-4e4c-96a1-4619e17bbada": {
+      "intervals": [
+        [
+          1795433435829,
+          1795435283166
+        ],
+        [
+          1795504945960,
+          1795505927880
+        ],
+        [
+          1795517467903,
+          1795518446720
+        ],
+        [
+          1795519195063,
+          1795519532018
+        ],
+        [
+          1795526398081,
+          1795527670845
+        ],
+        [
+          1795543605240,
+          1795543803201
+        ],
+        [
+          1795547455473,
+          1795547734146
+        ]
+      ],
+      "projectKey": "git:d10143ad3128e919bef93e310937b12bbbb9a7ea",
+      "projectName": "milk-me-not",
+      "firstSeen": "2026-11-23T11:30:35.829Z",
+      "lastSeen": "2026-11-24T19:15:34.146Z",
+      "activeMs": 5894427,
+      "days": [
+        "2026-11-23",
+        "2026-11-24"
+      ],
+      "prompts": 19,
+      "assistantMessages": 200,
+      "compactions": 2,
+      "apiErrors": 0,
+      "webSearches": 0,
+      "webFetches": 0,
+      "totals": {
+        "input": 406,
+        "output": 156381,
+        "cacheWrite": 1032704,
+        "cacheRead": 38752985
+      },
+      "byModel": {
+        "claude-opus-5": {
+          "input": 406,
+          "output": 156381,
+          "cacheWrite": 1032704,
+          "cacheRead": 38752985
+        }
+      },
+      "tools": {
+        "mcp__ccd_turn__update_plan": 29,
+        "Bash": 40,
+        "PowerShell": 83,
+        "Skill": 1,
+        "ToolSearch": 7,
+        "EnterWorktree": 2,
+        "Read": 5,
+        "Edit": 9,
+        "Grep": 2,
+        "mcp__ccd_turn__wrap_up": 15,
+        "mcp__pinboard__update": 14,
+        "mcp__ccd_pr__get_status": 7,
+        "ExitWorktree": 3,
+        "mcp__ccd_session_mgmt__list_sessions": 2,
+        "ReadNotifications": 1,
+        "mcp__ccd_session_mgmt__archive_session": 2
+      },
+      "fileHashes": [
+        "a0ac2584c38b",
+        "6b52038f3034",
+        "7a7aff03a106",
+        "21122056af4c",
+        "843d2627544c"
+      ],
+      "branchHashes": [
+        "0d6e4079e367",
+        "edafdfc7ab86",
+        "1a8fc63e3f2c"
+      ],
+      "prCount": 3,
+      "skills": {
+        "superpowers:systematic-debugging": 38
+      },
+      "archivedAt": "2026-12-03T13:11:49.739Z",
+      "countedPerMessageId": true
+    },
+    "ab4db0fb-f53c-4c3e-94ea-6a7e56171bca": {
+      "intervals": [
+        [
+          1796026492135,
+          1796027214502
+        ]
+      ],
+      "projectKey": "git:d10143ad3128e919bef93e310937b12bbbb9a7ea",
+      "projectName": "milk-me-not",
+      "firstSeen": "2026-11-30T08:14:52.135Z",
+      "lastSeen": "2026-11-30T08:26:54.502Z",
+      "activeMs": 722367,
+      "days": [
+        "2026-11-30"
+      ],
+      "prompts": 4,
+      "assistantMessages": 24,
+      "compactions": 0,
+      "apiErrors": 0,
+      "webSearches": 0,
+      "webFetches": 0,
+      "totals": {
+        "input": 66,
+        "output": 7034,
+        "cacheWrite": 128931,
+        "cacheRead": 2819836
+      },
+      "byModel": {
+        "claude-opus-5-5": {
+          "input": 66,
+          "output": 7034,
+          "cacheWrite": 128931,
+          "cacheRead": 2819836
+        }
+      },
+      "tools": {
+        "mcp__ccd_turn__update_plan": 1,
+        "PowerShell": 2,
+        "Bash": 6,
+        "ToolSearch": 3,
+        "mcp__ccd_session__start_session": 1,
+        "mcp__ccd_turn__wrap_up": 3,
+        "mcp__pinboard__update": 2,
+        "mcp__ccd_session_mgmt__archive_session": 4
+      },
+      "fileHashes": [],
+      "branchHashes": [
+        "0d6e4079e367"
+      ],
+      "prCount": 0,
+      "skills": {},
+      "archivedAt": "2026-12-03T13:11:49.739Z",
+      "countedPerMessageId": true
+    },
+    "b367e28a-51ba-46a4-b96f-349b1135e1af": {
+      "intervals": [
+        [
+          1795629604111,
+          1795632002425
+        ],
+        [
+          1795634862011,
+          1795635036915
+        ],
+        [
+          1795635797802,
+          1795636387542
+        ],
+        [
+          1795693300890,
+          1795693310190
+        ],
+        [
+          1795694681396,
+          1795694688032
+        ],
+        [
+          1795695288163,
+          1795695294736
+        ],
+        [
+          1795696038606,
+          1795696041833
+        ],
+        [
+          1795697967366,
+          1795698101285
+        ],
+        [
+          1795700697111,
+          1795700772501
+        ]
+      ],
+      "projectKey": "git:d10143ad3128e919bef93e310937b12bbbb9a7ea",
+      "projectName": "milk-me-not",
+      "firstSeen": "2026-11-25T18:00:04.111Z",
+      "lastSeen": "2026-11-26T13:46:12.501Z",
+      "activeMs": 3398003,
+      "days": [
+        "2026-11-25",
+        "2026-11-26"
+      ],
+      "prompts": 24,
+      "assistantMessages": 92,
+      "compactions": 2,
+      "apiErrors": 0,
+      "webSearches": 0,
+      "webFetches": 0,
+      "totals": {
+        "input": 248,
+        "output": 52075,
+        "cacheWrite": 299742,
+        "cacheRead": 14551662
+      },
+      "byModel": {
+        "claude-opus-5-5": {
+          "input": 248,
+          "output": 52075,
+          "cacheWrite": 299742,
+          "cacheRead": 14551662
+        }
+      },
+      "tools": {
+        "Artifact": 14,
+        "Bash": 14,
+        "mcp__ccd_turn__wrap_up": 10,
+        "ToolSearch": 3,
+        "mcp__pinboard__update": 14,
+        "mcp__ccd_turn__update_plan": 8,
+        "Skill": 2,
+        "Write": 1,
+        "mcp__Claude_Browser__preview_start": 1,
+        "mcp__Claude_Browser__browser_batch": 1,
+        "Grep": 2,
+        "Edit": 17,
+        "mcp__ccd_session__start_session": 4,
+        "PowerShell": 5,
+        "Read": 1,
+        "mcp__ccd_session_mgmt__archive_session": 2
+      },
+      "fileHashes": [
+        "7c2748d56943"
+      ],
+      "branchHashes": [
+        "0d6e4079e367"
+      ],
+      "prCount": 0,
+      "skills": {
+        "artifact-diagramming": 14
+      },
+      "archivedAt": "2026-12-03T13:11:49.739Z",
+      "countedPerMessageId": true
+    },
+    "d28acfe4-6a5f-461d-a1e0-4ae934c803bf": {
+      "intervals": [
+        [
+          1796289799198,
+          1796290649550
+        ],
+        [
+          1796301903769,
+          1796301923993
+        ]
+      ],
+      "projectKey": "git:d10143ad3128e919bef93e310937b12bbbb9a7ea",
+      "projectName": "milk-me-not",
+      "firstSeen": "2026-12-03T09:23:19.198Z",
+      "lastSeen": "2026-12-03T12:45:23.993Z",
+      "activeMs": 870576,
+      "days": [
+        "2026-12-03"
+      ],
+      "prompts": 3,
+      "assistantMessages": 74,
+      "compactions": 0,
+      "apiErrors": 0,
+      "webSearches": 0,
+      "webFetches": 0,
+      "totals": {
+        "input": 156,
+        "output": 30251,
+        "cacheWrite": 866614,
+        "cacheRead": 14246433
+      },
+      "byModel": {
+        "claude-fable-5-2": {
+          "input": 156,
+          "output": 30251,
+          "cacheWrite": 866614,
+          "cacheRead": 14246433
+        }
+      },
+      "tools": {
+        "mcp__ccd_turn__update_plan": 7,
+        "Skill": 1,
+        "ToolSearch": 3,
+        "mcp__claude-in-chrome__tabs_context_mcp": 4,
+        "mcp__pinboard__update": 4,
+        "mcp__claude-in-chrome__browser_batch": 53,
+        "mcp__claude-in-chrome__read_page": 1,
+        "mcp__claude-in-chrome__find": 1,
+        "mcp__claude-in-chrome__tabs_close_mcp": 15,
+        "PowerShell": 2,
+        "mcp__claude-in-chrome__computer": 1,
+        "mcp__ccd_session_mgmt__archive_session": 2
+      },
+      "fileHashes": [],
+      "branchHashes": [
+        "0d6e4079e367"
+      ],
+      "prCount": 0,
+      "skills": {
+        "anthropic-skills:chrome-browser": 7
+      },
+      "archivedAt": "2026-12-03T13:11:49.739Z",
+      "countedPerMessageId": true
+    },
+    "d47bc3cf-7b5e-4313-a507-671f94450f85": {
+      "intervals": [
+        [
+          1795629030626,
+          1795630300895
+        ],
+        [
+          1795631149025,
+          1795631920334
+        ]
+      ],
+      "projectKey": "git:d10143ad3128e919bef93e310937b12bbbb9a7ea",
+      "projectName": "milk-me-not",
+      "firstSeen": "2026-11-25T17:50:30.626Z",
+      "lastSeen": "2026-11-25T18:38:40.334Z",
+      "activeMs": 2041578,
+      "days": [
+        "2026-11-25"
+      ],
+      "prompts": 5,
+      "assistantMessages": 72,
+      "compactions": 0,
+      "apiErrors": 0,
+      "webSearches": 0,
+      "webFetches": 0,
+      "totals": {
+        "input": 150,
+        "output": 51950,
+        "cacheWrite": 225798,
+        "cacheRead": 13213377
+      },
+      "byModel": {
+        "claude-opus-5": {
+          "input": 150,
+          "output": 51950,
+          "cacheWrite": 225798,
+          "cacheRead": 13213377
+        }
+      },
+      "tools": {
+        "mcp__ccd_turn__update_plan": 12,
+        "Bash": 54,
+        "mcp__ccd_turn__wrap_up": 5,
+        "ToolSearch": 6,
+        "mcp__pinboard__update": 6,
+        "mcp__ccd_session__start_session": 1,
+        "mcp__ccd_session__dismiss_task": 1,
+        "EnterWorktree": 1,
+        "mcp__ccd_pr__get_status": 1,
+        "ExitWorktree": 2,
+        "mcp__ccd_session_mgmt__archive_session": 2
+      },
+      "fileHashes": [],
+      "branchHashes": [
+        "0d6e4079e367",
+        "b70a59201935"
+      ],
+      "prCount": 1,
+      "skills": {},
+      "archivedAt": "2026-12-03T13:11:49.739Z",
+      "countedPerMessageId": true
+    },
+    "dbfde816-1264-4959-96a8-01d1735a92b6": {
+      "intervals": [
+        [
+          1796026832051,
+          1796027113075
+        ]
+      ],
+      "projectKey": "git:d10143ad3128e919bef93e310937b12bbbb9a7ea",
+      "projectName": "milk-me-not",
+      "firstSeen": "2026-11-30T08:20:32.051Z",
+      "lastSeen": "2026-11-30T08:25:13.075Z",
+      "activeMs": 281024,
+      "days": [
+        "2026-11-30"
+      ],
+      "prompts": 2,
+      "assistantMessages": 20,
+      "compactions": 0,
+      "apiErrors": 0,
+      "webSearches": 0,
+      "webFetches": 0,
+      "totals": {
+        "input": 50,
+        "output": 6432,
+        "cacheWrite": 140344,
+        "cacheRead": 2505607
+      },
+      "byModel": {
+        "claude-opus-5-5": {
+          "input": 50,
+          "output": 6432,
+          "cacheWrite": 140344,
+          "cacheRead": 2505607
+        }
+      },
+      "tools": {
+        "mcp__ccd_turn__update_plan": 2,
+        "Bash": 10,
+        "ToolSearch": 2,
+        "mcp__ccd_session_mgmt__list_sessions": 1,
+        "Read": 1,
+        "mcp__ccd_turn__wrap_up": 2,
+        "mcp__pinboard__update": 3
+      },
+      "fileHashes": [
+        "e2484a8a4374"
+      ],
+      "branchHashes": [
+        "0d6e4079e367"
+      ],
+      "prCount": 0,
+      "skills": {},
+      "archivedAt": "2026-12-03T13:11:49.739Z",
+      "countedPerMessageId": true
+    },
+    "f7d1388a-e4aa-4267-a9d3-02ab7a062e38": {
+      "intervals": [
+        [
+          1796303053531,
+          1796303546105
+        ]
+      ],
+      "projectKey": "git:d10143ad3128e919bef93e310937b12bbbb9a7ea",
+      "projectName": "milk-me-not",
+      "firstSeen": "2026-12-03T13:04:13.531Z",
+      "lastSeen": "2026-12-03T13:12:26.105Z",
+      "activeMs": 492574,
+      "days": [
+        "2026-12-03"
+      ],
+      "prompts": 1,
+      "assistantMessages": 33,
+      "compactions": 0,
+      "apiErrors": 0,
+      "webSearches": 0,
+      "webFetches": 0,
+      "totals": {
+        "input": 66,
+        "output": 18466,
+        "cacheWrite": 130167,
+        "cacheRead": 4761446
+      },
+      "byModel": {
+        "claude-opus-5-5": {
+          "input": 66,
+          "output": 18466,
+          "cacheWrite": 130167,
+          "cacheRead": 4761446
+        }
+      },
+      "tools": {
+        "mcp__ccd_turn__update_plan": 3,
+        "Skill": 1,
+        "ToolSearch": 1,
+        "mcp__claude-in-chrome__tabs_context_mcp": 6,
+        "mcp__claude-in-chrome__browser_batch": 21,
+        "mcp__claude-in-chrome__javascript_tool": 11,
+        "mcp__claude-in-chrome__find": 1,
+        "mcp__claude-in-chrome__computer": 4,
+        "mcp__claude-in-chrome__tabs_create_mcp": 1,
+        "mcp__claude-in-chrome__tabs_close_mcp": 3
+      },
+      "fileHashes": [],
+      "branchHashes": [
+        "0d6e4079e367"
+      ],
+      "prCount": 0,
+      "skills": {
+        "anthropic-skills:chrome-browser": 83
+      },
+      "archivedAt": "2026-12-03T13:11:49.739Z",
+      "countedPerMessageId": true
+    },
+    "dd0a0718-6779-4f18-9395-eb5888916171": {
+      "intervals": [
+        [
+          1795433486478,
+          1795433809251
+        ],
+        [
+          1795434590720,
+          1795435154105
+        ],
+        [
+          1795436041258,
+          1795436288672
+        ],
+        [
+          1795457864917,
+          1795458041740
+        ],
+        [
+          1795504929380,
+          1795505115921
+        ],
+        [
+          1795628873999,
+          1795629844568
+        ],
+        [
+          1795630491460,
+          1795630596606
+        ],
+        [
+          1795701574782,
+          1795702754268
+        ],
+        [
+          1795705619322,
+          1795705872602
+        ],
+        [
+          1795722888221,
+          1795723196208
+        ],
+        [
+          1795724049993,
+          1795724816180
+        ],
+        [
+          1795725529847,
+          1795727120649
+        ]
+      ],
+      "projectKey": "git:d10143ad3128e919bef93e310937b12bbbb9a7ea",
+      "projectName": "milk-me-not",
+      "firstSeen": "2026-11-23T11:31:26.478Z",
+      "lastSeen": "2026-11-26T21:05:20.649Z",
+      "activeMs": 6670393,
+      "days": [
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-26"
+      ],
+      "prompts": 30,
+      "assistantMessages": 283,
+      "compactions": 4,
+      "apiErrors": 1,
+      "webSearches": 0,
+      "webFetches": 0,
+      "totals": {
+        "input": 568,
+        "output": 191979,
+        "cacheWrite": 1221359,
+        "cacheRead": 53245766
+      },
+      "byModel": {
+        "claude-opus-5": {
+          "input": 568,
+          "output": 191979,
+          "cacheWrite": 1221359,
+          "cacheRead": 53245766
+        },
+        "<synthetic>": {
+          "input": 0,
+          "output": 0,
+          "cacheWrite": 0,
+          "cacheRead": 0
+        }
+      },
+      "tools": {
+        "Bash": 143,
+        "mcp__ccd_turn__wrap_up": 32,
+        "mcp__pinboard__update": 21,
+        "mcp__ccd_turn__update_plan": 46,
+        "Grep": 7,
+        "ToolSearch": 16,
+        "EnterWorktree": 2,
+        "Edit": 5,
+        "mcp__ccd_pr__get_status": 5,
+        "mcp__ccd_session__start_session": 1,
+        "ExitWorktree": 2,
+        "mcp__ccd_session_mgmt__list_sessions": 2,
+        "mcp__7f3fdd1e-b4a1-4287-96f6-1cbd34f7c012__outlook_email_search": 7,
+        "WebSearch": 2,
+        "mcp__ba0db577-4b1f-4372-9752-56924cb86c70__list_projects": 1,
+        "mcp__claude-in-chrome__navigate": 2,
+        "mcp__claude-in-chrome__read_page": 1,
+        "mcp__claude-in-chrome__tabs_close_mcp": 1,
+        "Write": 1,
+        "mcp__claude-in-chrome__tabs_context_mcp": 1,
+        "mcp__Claude_Browser__navigate": 1,
+        "mcp__Claude_Browser__javascript_tool": 3,
+        "mcp__Claude_Browser__browser_batch": 1,
+        "mcp__Claude_Browser__read_network_requests": 1,
+        "mcp__ccd_session_mgmt__archive_session": 2
+      },
+      "fileHashes": [
+        "db06bb1d84b4",
+        "330e4eebe129",
+        "34abc6ba64e6"
+      ],
+      "branchHashes": [
+        "0d6e4079e367",
+        "9cbbfa72d8b8",
+        "85b3bfed5620",
+        "b5180223165a",
+        "a246bdafdce0"
+      ],
+      "prCount": 3,
+      "skills": {},
+      "archivedAt": "2026-12-03T13:11:49.739Z",
+      "countedPerMessageId": true
+    },
+    "9003b9a0-018d-4e03-ae87-3d40a01e0ea1": {
+      "intervals": [
+        [
+          1796054192701,
+          1796054525826
+        ],
+        [
+          1796065326198,
+          1796065414407
+        ]
+      ],
+      "projectKey": "git:d10143ad3128e919bef93e310937b12bbbb9a7ea",
+      "projectName": "milk-me-not",
+      "firstSeen": "2026-11-30T15:56:32.701Z",
+      "lastSeen": "2026-11-30T19:03:34.407Z",
+      "activeMs": 421334,
+      "days": [
+        "2026-11-30"
+      ],
+      "prompts": 3,
+      "assistantMessages": 40,
+      "compactions": 0,
+      "apiErrors": 0,
+      "webSearches": 0,
+      "webFetches": 0,
+      "totals": {
+        "input": 96,
+        "output": 22294,
+        "cacheWrite": 289035,
+        "cacheRead": 6513401
+      },
+      "byModel": {
+        "claude-opus-5-5": {
+          "input": 96,
+          "output": 22294,
+          "cacheWrite": 289035,
+          "cacheRead": 6513401
+        }
+      },
+      "tools": {
+        "mcp__ccd_turn__update_plan": 4,
+        "Bash": 22,
+        "Read": 2,
+        "Write": 3,
+        "ToolSearch": 4,
+        "mcp__ccd_pr__get_status": 1,
+        "mcp__ccd_turn__wrap_up": 2,
+        "mcp__pinboard__update": 4,
+        "mcp__ccd_pr__set_monitor": 1,
+        "mcp__ccd_session_mgmt__archive_session": 2
+      },
+      "fileHashes": [
+        "4f36d8d53920",
+        "a7d8529edbf1",
+        "993c453d1ab9",
+        "d5ec63031fb7"
+      ],
+      "branchHashes": [
+        "48b1e27bd899"
+      ],
+      "prCount": 1,
+      "skills": {},
+      "archivedAt": "2026-12-03T13:11:49.739Z",
+      "countedPerMessageId": true
+    },
+    "4c8bc3d6-e89c-4ae8-8a4f-244ee2e5f858": {
+      "intervals": [
+        [
+          1796027487959,
+          1796027749667
+        ],
+        [
+          1796053104113,
+          1796053183214
+        ],
+        [
+          1796053858624,
+          1796054192120
+        ],
+        [
+          1796065346945,
+          1796065933574
+        ]
+      ],
+      "projectKey": "git:d10143ad3128e919bef93e310937b12bbbb9a7ea",
+      "projectName": "milk-me-not",
+      "firstSeen": "2026-11-30T08:31:27.959Z",
+      "lastSeen": "2026-11-30T19:12:13.574Z",
+      "activeMs": 1260934,
+      "days": [
+        "2026-11-30"
+      ],
+      "prompts": 9,
+      "assistantMessages": 115,
+      "compactions": 0,
+      "apiErrors": 0,
+      "webSearches": 0,
+      "webFetches": 0,
+      "totals": {
+        "input": 274,
+        "output": 46303,
+        "cacheWrite": 506347,
+        "cacheRead": 17650021
+      },
+      "byModel": {
+        "claude-opus-5-5": {
+          "input": 262,
+          "output": 42137,
+          "cacheWrite": 464427,
+          "cacheRead": 17539971
+        },
+        "claude-haiku-5-5": {
+          "input": 12,
+          "output": 4166,
+          "cacheWrite": 41920,
+          "cacheRead": 110050
+        }
+      },
+      "tools": {
+        "mcp__ccd_turn__update_plan": 21,
+        "Bash": 60,
+        "mcp__ccd_turn__wrap_up": 9,
+        "ToolSearch": 7,
+        "mcp__pinboard__update": 8,
+        "EnterWorktree": 1,
+        "Write": 3,
+        "Edit": 13,
+        "mcp__ccd_pr__get_status": 5,
+        "mcp__ccd_session__mark_chapter": 1,
+        "mcp__ccd_session__start_session": 4,
+        "mcp__ccd_session__dismiss_task": 2,
+        "AskUserQuestion": 2,
+        "Skill": 1,
+        "mcp__plugin_sanity_Sanity__patch_documents": 1,
+        "mcp__plugin_sanity_Sanity__publish_documents": 1,
+        "Read": 2,
+        "mcp__Claude_Browser__preview_start": 1,
+        "mcp__Claude_Browser__navigate": 1,
+        "mcp__Claude_Browser__find": 1,
+        "mcp__Claude_Browser__read_console_messages": 1,
+        "mcp__Claude_Browser__javascript_tool": 1,
+        "mcp__Claude_Browser__computer": 1,
+        "mcp__Claude_Browser__preview_stop": 1,
+        "WebSearch": 2,
+        "Agent": 1,
+        "mcp__ccd_session_mgmt__archive_session": 2,
+        "WebFetch": 5,
+        "SubagentHandback": 1
+      },
+      "fileHashes": [
+        "015a0bb4d290",
+        "93935dfb7060",
+        "4ec2d64348c6",
+        "2d0e89335b37",
+        "925ac777b0c0",
+        "18d17ba985a2"
+      ],
+      "branchHashes": [
+        "0d6e4079e367",
+        "79b0daa21145",
+        "34418cabafc8",
+        "bf318161a45b",
+        "e780b20c303f"
+      ],
+      "prCount": 3,
+      "skills": {
+        "portfolio-updater": 7
+      },
+      "archivedAt": "2026-12-03T13:11:49.739Z",
+      "countedPerMessageId": true
+    },
+    "68c4f414-de3a-4c89-a05c-3ac2eb0e6f76": {
+      "intervals": [
+        [
+          1796027300506,
+          1796027510212
+        ]
+      ],
+      "projectKey": "git:d10143ad3128e919bef93e310937b12bbbb9a7ea",
+      "projectName": "milk-me-not",
+      "firstSeen": "2026-11-30T08:28:20.506Z",
+      "lastSeen": "2026-11-30T08:31:50.212Z",
+      "activeMs": 209706,
+      "days": [
+        "2026-11-30"
+      ],
+      "prompts": 2,
+      "assistantMessages": 25,
+      "compactions": 0,
+      "apiErrors": 0,
+      "webSearches": 0,
+      "webFetches": 0,
+      "totals": {
+        "input": 58,
+        "output": 8952,
+        "cacheWrite": 85435,
+        "cacheRead": 2902080
+      },
+      "byModel": {
+        "claude-opus-5-5": {
+          "input": 58,
+          "output": 8952,
+          "cacheWrite": 85435,
+          "cacheRead": 2902080
+        }
+      },
+      "tools": {
+        "mcp__ccd_turn__update_plan": 4,
+        "ToolSearch": 3,
+        "EnterWorktree": 1,
+        "Bash": 13,
+        "Read": 5,
+        "Grep": 1,
+        "Edit": 5,
+        "mcp__ccd_pr__get_status": 1,
+        "mcp__ccd_turn__wrap_up": 1,
+        "mcp__ccd_pr__set_monitor": 1
+      },
+      "fileHashes": [
+        "62aa3cec546a",
+        "314aec3b77f9",
+        "2617563de0dc",
+        "3f80957a4be6"
+      ],
+      "branchHashes": [
+        "0d6e4079e367",
+        "f4279b68e327"
+      ],
+      "prCount": 1,
+      "skills": {},
+      "archivedAt": "2026-12-03T13:11:49.739Z",
+      "countedPerMessageId": true
+    },
+    "be711f9b-2c7f-4bab-9088-fbb21ad14814": {
+      "intervals": [
+        [
+          1796067697308,
+          1796068010220
+        ],
+        [
+          1796069122145,
+          1796069681880
+        ],
+        [
+          1796071674447,
+          1796071857814
+        ],
+        [
+          1796073527498,
+          1796073533644
+        ],
+        [
+          1796110325432,
+          1796110340282
+        ]
+      ],
+      "projectKey": "git:d10143ad3128e919bef93e310937b12bbbb9a7ea",
+      "projectName": "milk-me-not",
+      "firstSeen": "2026-11-30T19:41:37.308Z",
+      "lastSeen": "2026-12-01T07:32:20.282Z",
+      "activeMs": 1077010,
+      "days": [
+        "2026-11-30",
+        "2026-12-01"
+      ],
+      "prompts": 5,
+      "assistantMessages": 81,
+      "compactions": 2,
+      "apiErrors": 0,
+      "webSearches": 0,
+      "webFetches": 0,
+      "totals": {
+        "input": 184,
+        "output": 55904,
+        "cacheWrite": 401215,
+        "cacheRead": 17031830
+      },
+      "byModel": {
+        "claude-fable-5-2": {
+          "input": 184,
+          "output": 55904,
+          "cacheWrite": 401215,
+          "cacheRead": 17031830
+        }
+      },
+      "tools": {
+        "ToolSearch": 4,
+        "mcp__ccd_turn__update_plan": 13,
+        "EnterWorktree": 1,
+        "Bash": 39,
+        "Grep": 2,
+        "Read": 28,
+        "Write": 10,
+        "mcp__Claude_Browser__preview_start": 4,
+        "Artifact": 3,
+        "mcp__Claude_Browser__preview_stop": 4,
+        "mcp__ccd_turn__wrap_up": 5,
+        "mcp__pinboard__update": 9,
+        "Edit": 22,
+        "mcp__ccd_pr__get_status": 5,
+        "SendUserFile": 2,
+        "mcp__ccd_session_mgmt__archive_session": 2
+      },
+      "fileHashes": [
+        "3ca8796c012a",
+        "aef32b37ebd3",
+        "f3925cc34c2d",
+        "a0afad1b6723",
+        "400c5c14a2a9",
+        "601b86dc9c0b",
+        "330b57be37e0",
+        "a5c316ac1483",
+        "aeae223e23f0",
+        "f992e2b8d6b7",
+        "abd4e7d83ef7",
+        "e91125615959",
+        "9e45e7b402c3",
+        "ad3f118f13ef",
+        "23d3c88368f6",
+        "8bd089d8d07b",
+        "b0d5d3fe5fbf",
+        "f28f425fba88",
+        "768e8fe5c0d2",
+        "122916cb0e4b",
+        "81f37ded2bb1",
+        "2f3526265388",
+        "386fd2440295",
+        "a633db46c3ee",
+        "596a8abdaef2",
+        "5e5627bdd0ac",
+        "3ad6771bef20",
+        "0ceb0b5590f2",
+        "dd49fe5f5177",
+        "decaf2f0576a",
+        "4ab113c77153",
+        "a08ed22a1b92",
+        "5435ce65e8be",
+        "61adf345002d",
+        "4ba1081c72b0",
+        "c20d39103fc0",
+        "04fd18c464aa",
+        "a57364c86b30",
+        "49a1d2d67135",
+        "513e5e392007",
+        "63dd3f84d95e",
+        "cc4f53db92ed",
+        "aeba56ec8212",
+        "669e4e9d4ef8"
+      ],
+      "branchHashes": [
+        "0d6e4079e367",
+        "8c09159c2c17",
+        "57bdb90f787f"
+      ],
+      "prCount": 2,
+      "skills": {},
+      "archivedAt": "2026-12-03T13:11:49.739Z",
+      "countedPerMessageId": true
+    },
+    "580037b5-1d05-42d5-a373-d25102d590f6": {
+      "intervals": [
+        [
+          1795635428944,
+          1795635797778
+        ],
+        [
+          1795678207594,
+          1795678590805
+        ],
+        [
+          1795693287762,
+          1795694777739
+        ],
+        [
+          1795695709613,
+          1795696038571
+        ],
+        [
+          1795697547568,
+          1795697837007
+        ]
+      ],
+      "projectKey": "git:d10143ad3128e919bef93e310937b12bbbb9a7ea",
+      "projectName": "milk-me-not",
+      "firstSeen": "2026-11-25T19:37:08.944Z",
+      "lastSeen": "2026-11-26T12:57:17.007Z",
+      "activeMs": 2860419,
+      "days": [
+        "2026-11-25",
+        "2026-11-26"
+      ],
+      "prompts": 6,
+      "assistantMessages": 127,
+      "compactions": 0,
+      "apiErrors": 0,
+      "webSearches": 0,
+      "webFetches": 0,
+      "totals": {
+        "input": 290,
+        "output": 55411,
+        "cacheWrite": 545851,
+        "cacheRead": 23319402
+      },
+      "byModel": {
+        "claude-opus-5-5": {
+          "input": 286,
+          "output": 54102,
+          "cacheWrite": 535705,
+          "cacheRead": 23313525
+        },
+        "claude-haiku-5-5": {
+          "input": 4,
+          "output": 1309,
+          "cacheWrite": 10146,
+          "cacheRead": 5877
+        }
+      },
+      "tools": {
+        "mcp__ccd_turn__update_plan": 6,
+        "Bash": 60,
+        "Write": 2,
+        "ToolSearch": 4,
+        "mcp__ccd_pr__get_status": 1,
+        "mcp__ccd_turn__wrap_up": 5,
+        "Agent": 1,
+        "PowerShell": 17,
+        "AskUserQuestion": 2,
+        "mcp__claude-in-chrome__navigate": 1,
+        "mcp__claude-in-chrome__tabs_context_mcp": 1,
+        "mcp__Claude_Browser__preview_start": 2,
+        "mcp__Claude_Browser__javascript_tool": 7,
+        "mcp__Claude_Browser__read_network_requests": 2,
+        "mcp__Claude_Browser__read_console_messages": 1,
+        "mcp__Claude_Browser__navigate": 1,
+        "Artifact": 3,
+        "mcp__Claude_Browser__tabs_close": 2,
+        "mcp__ccd_session__start_session": 3,
+        "mcp__ccd_session_mgmt__archive_session": 2,
+        "WebFetch": 1,
+        "SubagentHandback": 1
+      },
+      "fileHashes": [
+        "7adb18b286d9",
+        "0969ff94bbb4",
+        "1386a6d7030a"
+      ],
+      "branchHashes": [
+        "ab1140f91b65",
+        "e594e91894ae"
+      ],
+      "prCount": 2,
+      "skills": {},
+      "archivedAt": "2026-12-03T13:11:49.739Z",
+      "countedPerMessageId": true
+    },
+    "aa8f0347-289c-42a3-ba66-abe27cfdc433": {
+      "intervals": [
+        [
+          1795705112129,
+          1795706407640
+        ],
+        [
+          1795722937778,
+          1795724423475
+        ],
+        [
+          1795725869456,
+          1795726820272
+        ],
+        [
+          1795764807842,
+          1795764855547
+        ],
+        [
+          1795765679009,
+          1795765686421
+        ],
+        [
+          1795766638136,
+          1795766646818
+        ]
+      ],
+      "projectKey": "git:d10143ad3128e919bef93e310937b12bbbb9a7ea",
+      "projectName": "milk-me-not",
+      "firstSeen": "2026-11-26T14:58:32.129Z",
+      "lastSeen": "2026-11-27T08:04:06.818Z",
+      "activeMs": 3795823,
+      "days": [
+        "2026-11-26",
+        "2026-11-27"
+      ],
+      "prompts": 20,
+      "assistantMessages": 241,
+      "compactions": 4,
+      "apiErrors": 0,
+      "webSearches": 0,
+      "webFetches": 0,
+      "totals": {
+        "input": 540,
+        "output": 146511,
+        "cacheWrite": 742894,
+        "cacheRead": 50262106
+      },
+      "byModel": {
+        "claude-opus-5-5": {
+          "input": 540,
+          "output": 146511,
+          "cacheWrite": 742894,
+          "cacheRead": 50262106
+        }
+      },
+      "tools": {
+        "mcp__ccd_turn__update_plan": 15,
+        "Skill": 3,
+        "PowerShell": 3,
+        "Bash": 128,
+        "Read": 33,
+        "AskUserQuestion": 5,
+        "ToolSearch": 7,
+        "WebSearch": 2,
+        "mcp__ccd_turn__wrap_up": 10,
+        "Write": 14,
+        "mcp__pinboard__update": 3,
+        "Edit": 18,
+        "mcp__Claude_Browser__preview_start": 5,
+        "mcp__Claude_Browser__resize_window": 5,
+        "mcp__Claude_Browser__javascript_tool": 4,
+        "mcp__Claude_Browser__tabs_context": 1,
+        "mcp__Claude_Browser__navigate": 1,
+        "mcp__Claude_Browser__computer": 3,
+        "mcp__claude-in-chrome__tabs_context_mcp": 1,
+        "mcp__Claude_Browser__preview_stop": 5,
+        "Agent": 1,
+        "mcp__ccd_pr__get_status": 5,
+        "mcp__ccd_session__start_session": 1,
+        "Grep": 2,
+        "mcp__Claude_Browser__browser_batch": 3,
+        "SendUserFile": 4,
+        "Artifact": 2,
+        "mcp__ccd_session_mgmt__search_session_transcripts": 3,
+        "mcp__ccd_session_mgmt__archive_session": 2,
+        "SubagentHandback": 1
+      },
+      "fileHashes": [
+        "393f131a8301",
+        "803d3d0d80b6",
+        "547f4d567abe",
+        "64b9817cc550",
+        "394866aec124",
+        "ee5586040505",
+        "e347dfae94ce",
+        "5050679164b0",
+        "3955bd6953d8",
+        "45b18725fa5d",
+        "65860d18012b",
+        "cc5bc3e8e3b0",
+        "c54a88f4a8b4",
+        "b6a8c20eea60",
+        "7097debd24c0",
+        "9cde177257e4",
+        "6c50265f119c",
+        "461e261e310e",
+        "bc0517b5e121",
+        "03490bd2c78c",
+        "f26e8d11d32f",
+        "af25ccb8548e",
+        "7ee31e762017",
+        "8662159e2103",
+        "90962700fd6f",
+        "6461f3374a03",
+        "6237f917a3d5",
+        "017bec22a669",
+        "1d5b8e619d05",
+        "4d33287131d9",
+        "8817a4c131cb",
+        "b1b8d08f8a2c",
+        "4fb34eee0686",
+        "8b7e0e6c5039",
+        "d57d5d26f574",
+        "08dd0f7a0d0c",
+        "630e0c6fe3ad",
+        "012f64ffd5e3"
+      ],
+      "branchHashes": [
+        "2a2c81f2e8ce",
+        "ae9cf2401a25",
+        "0db169856950",
+        "b5180223165a",
+        "ca95822acbd2",
+        "0c3ec850610f"
+      ],
+      "prCount": 5,
+      "skills": {
+        "superpowers:brainstorming": 17,
+        "superpowers:writing-plans": 18,
+        "superpowers:executing-plans": 113
+      },
+      "archivedAt": "2026-12-03T13:11:49.739Z",
+      "countedPerMessageId": true
+    },
+    "37ccae52-0fd3-4b3c-81de-0c6693ef2d65": {
+      "intervals": [
+        [
+          1795703869025,
+          1795705255847
+        ],
+        [
+          1795706407661,
+          1795706414197
+        ],
+        [
+          1795727119718,
+          1795727347565
+        ],
+        [
+          1795764854008,
+          1795765690216
+        ],
+        [
+          1795766552506,
+          1795766672696
+        ]
+      ],
+      "projectKey": "git:d10143ad3128e919bef93e310937b12bbbb9a7ea",
+      "projectName": "milk-me-not",
+      "firstSeen": "2026-11-26T14:37:49.025Z",
+      "lastSeen": "2026-11-27T08:04:32.696Z",
+      "activeMs": 2577603,
+      "days": [
+        "2026-11-26",
+        "2026-11-27"
+      ],
+      "prompts": 15,
+      "assistantMessages": 76,
+      "compactions": 0,
+      "apiErrors": 0,
+      "webSearches": 0,
+      "webFetches": 0,
+      "totals": {
+        "input": 200,
+        "output": 26280,
+        "cacheWrite": 340954,
+        "cacheRead": 10451975
+      },
+      "byModel": {
+        "claude-opus-5-5": {
+          "input": 200,
+          "output": 26280,
+          "cacheWrite": 340954,
+          "cacheRead": 10451975
+        }
+      },
+      "tools": {
+        "mcp__ccd_turn__update_plan": 8,
+        "Bash": 24,
+        "Grep": 1,
+        "mcp__ccd_turn__wrap_up": 8,
+        "ToolSearch": 6,
+        "mcp__pinboard__update": 11,
+        "mcp__ccd_session__start_session": 4,
+        "mcp__ccd_session__dismiss_task": 1,
+        "mcp__plugin_supabase_supabase__execute_sql": 5,
+        "EnterWorktree": 1,
+        "Read": 2,
+        "Edit": 1,
+        "Write": 1,
+        "mcp__ccd_pr__get_status": 2,
+        "mcp__ccd_session_mgmt__archive_session": 2
+      },
+      "fileHashes": [
+        "d54376676797",
+        "b3ee75e908b8"
+      ],
+      "branchHashes": [
+        "0d6e4079e367",
+        "999b8ac7fd6d"
+      ],
+      "prCount": 1,
+      "skills": {},
+      "archivedAt": "2026-12-03T13:11:49.739Z",
+      "countedPerMessageId": true
+    },
+    "87573f09-7491-403f-89dd-d27c7be73a60": {
+      "intervals": [
+        [
+          1795722591783,
+          1795723710589
+        ]
+      ],
+      "projectKey": "git:d10143ad3128e919bef93e310937b12bbbb9a7ea",
+      "projectName": "milk-me-not",
+      "firstSeen": "2026-11-26T19:49:51.783Z",
+      "lastSeen": "2026-11-26T20:08:30.589Z",
+      "activeMs": 1118806,
+      "days": [
+        "2026-11-26"
+      ],
+      "prompts": 4,
+      "assistantMessages": 49,
+      "compactions": 0,
+      "apiErrors": 0,
+      "webSearches": 0,
+      "webFetches": 0,
+      "totals": {
+        "input": 122,
+        "output": 21286,
+        "cacheWrite": 118775,
+        "cacheRead": 6860344
+      },
+      "byModel": {
+        "claude-opus-5-5": {
+          "input": 122,
+          "output": 21286,
+          "cacheWrite": 118775,
+          "cacheRead": 6860344
+        }
+      },
+      "tools": {
+        "mcp__ccd_turn__update_plan": 3,
+        "Read": 1,
+        "Bash": 19,
+        "Grep": 1,
+        "mcp__ccd_turn__wrap_up": 4,
+        "ToolSearch": 4,
+        "EnterWorktree": 1,
+        "Write": 3,
+        "Edit": 2,
+        "mcp__Claude_Browser__preview_start": 1,
+        "mcp__Claude_Browser__navigate": 1,
+        "mcp__Claude_Browser__javascript_tool": 1,
+        "mcp__Claude_Browser__computer": 1,
+        "mcp__Claude_Browser__preview_stop": 1,
+        "mcp__ccd_pr__get_status": 1,
+        "mcp__pinboard__update": 2,
+        "mcp__ccd_session_mgmt__archive_session": 2
+      },
+      "fileHashes": [
+        "4202be6f9414",
+        "ac94f4f9d829",
+        "9829658974d3",
+        "6514b9be5cfd",
+        "6b54f42f2468"
+      ],
+      "branchHashes": [
+        "0d6e4079e367",
+        "065053ed01e8"
+      ],
+      "prCount": 1,
+      "skills": {},
+      "archivedAt": "2026-12-03T13:11:49.739Z",
+      "countedPerMessageId": true
+    },
+    "a63f9240-5673-4983-882a-f8e72ea89bc9": {
+      "intervals": [
+        [
+          1796067697174,
+          1796068367594
+        ],
+        [
+          1796069148124,
+          1796069278206
+        ]
+      ],
+      "projectKey": "git:d10143ad3128e919bef93e310937b12bbbb9a7ea",
+      "projectName": "milk-me-not",
+      "firstSeen": "2026-11-30T19:41:37.174Z",
+      "lastSeen": "2026-11-30T20:07:58.206Z",
+      "activeMs": 800502,
+      "days": [
+        "2026-11-30"
+      ],
+      "prompts": 1,
+      "assistantMessages": 53,
+      "compactions": 0,
+      "apiErrors": 0,
+      "webSearches": 0,
+      "webFetches": 0,
+      "totals": {
+        "input": 118,
+        "output": 37947,
+        "cacheWrite": 243375,
+        "cacheRead": 10522581
+      },
+      "byModel": {
+        "claude-fable-5-2": {
+          "input": 118,
+          "output": 37947,
+          "cacheWrite": 243375,
+          "cacheRead": 10522581
+        }
+      },
+      "tools": {
+        "ToolSearch": 4,
+        "mcp__ccd_turn__update_plan": 7,
+        "EnterWorktree": 1,
+        "Glob": 1,
+        "Bash": 33,
+        "Read": 23,
+        "mcp__Claude_Browser__preview_start": 2,
+        "Write": 8,
+        "Grep": 1,
+        "Edit": 3,
+        "SendUserFile": 1,
+        "mcp__ccd_pr__get_status": 1,
+        "mcp__ccd_turn__wrap_up": 2,
+        "mcp__pinboard__update": 4,
+        "mcp__Claude_Browser__preview_stop": 1,
+        "mcp__ccd_session_mgmt__archive_session": 2
+      },
+      "fileHashes": [
+        "9361c3e16a60",
+        "862f4a5793da",
+        "87f373c8bb6d",
+        "611e19be6b93",
+        "31baf47c4df4",
+        "402b0788ab90",
+        "0273243ff1d0",
+        "f7b22059b8db",
+        "a4920b30dc57",
+        "582177067d99",
+        "6f3729fc7ce6",
+        "3ecaf0d02fda",
+        "74d8a581b96c",
+        "c58b8ea5a3e1",
+        "1017f5103095",
+        "4e3b5ce27a39",
+        "1d8132b011c0",
+        "8962f9b2c032",
+        "48cabd1ce8d3",
+        "ff43350217a6",
+        "fec5c51d14e1",
+        "fc537deddf53",
+        "31c2b1224b23",
+        "9a8b2524b0d4",
+        "0b437152dbc7",
+        "16313fa04aa0",
+        "e0ae9ba806e0"
+      ],
+      "branchHashes": [
+        "0d6e4079e367",
+        "ab736f880819"
+      ],
+      "prCount": 1,
+      "skills": {},
+      "archivedAt": "2026-12-03T13:11:49.739Z",
+      "countedPerMessageId": true
+    },
+    "94d3e502-cde0-4db3-8cd6-66d710e24fd4": {
+      "intervals": [
+        [
+          1795527531580,
+          1795527728498
+        ],
+        [
+          1795543243819,
+          1795543355984
+        ]
+      ],
+      "projectKey": "git:d10143ad3128e919bef93e310937b12bbbb9a7ea",
+      "projectName": "milk-me-not",
+      "firstSeen": "2026-11-24T13:38:51.580Z",
+      "lastSeen": "2026-11-24T18:02:35.984Z",
+      "activeMs": 309083,
+      "days": [
+        "2026-11-24"
+      ],
+      "prompts": 3,
+      "assistantMessages": 32,
+      "compactions": 0,
+      "apiErrors": 0,
+      "webSearches": 0,
+      "webFetches": 0,
+      "totals": {
+        "input": 82,
+        "output": 12648,
+        "cacheWrite": 227795,
+        "cacheRead": 4002502
+      },
+      "byModel": {
+        "claude-opus-5-5": {
+          "input": 82,
+          "output": 12648,
+          "cacheWrite": 227795,
+          "cacheRead": 4002502
+        }
+      },
+      "tools": {
+        "ToolSearch": 4,
+        "mcp__ccd_turn__update_plan": 4,
+        "EnterWorktree": 1,
+        "Bash": 15,
+        "Write": 2,
+        "Grep": 1,
+        "Edit": 2,
+        "mcp__ccd_turn__wrap_up": 2,
+        "mcp__pinboard__update": 4,
+        "mcp__ccd_pr__get_status": 1,
+        "mcp__ccd_session_mgmt__archive_session": 2
+      },
+      "fileHashes": [
+        "441e2744108c",
+        "40441a7332cf"
+      ],
+      "branchHashes": [
+        "0d6e4079e367",
+        "a734eea54bde"
+      ],
+      "prCount": 1,
+      "skills": {},
+      "archivedAt": "2026-12-03T13:11:49.739Z",
+      "countedPerMessageId": true
+    },
+    "b8f5771e-f724-4044-b155-cf19c52a46bc": {
+      "intervals": [
+        [
+          1796067697003,
+          1796068045857
+        ],
+        [
+          1796069193462,
+          1796069785924
+        ],
+        [
+          1796071773197,
+          1796071893471
+        ],
+        [
+          1796073476593,
+          1796073530790
+        ],
+        [
+          1796110257917,
+          1796110271829
+        ]
+      ],
+      "projectKey": "git:d10143ad3128e919bef93e310937b12bbbb9a7ea",
+      "projectName": "milk-me-not",
+      "firstSeen": "2026-11-30T19:41:37.003Z",
+      "lastSeen": "2026-12-01T07:31:11.829Z",
+      "activeMs": 1129699,
+      "days": [
+        "2026-11-30",
+        "2026-12-01"
+      ],
+      "prompts": 3,
+      "assistantMessages": 77,
+      "compactions": 2,
+      "apiErrors": 0,
+      "webSearches": 0,
+      "webFetches": 0,
+      "totals": {
+        "input": 172,
+        "output": 69619,
+        "cacheWrite": 404843,
+        "cacheRead": 15133062
+      },
+      "byModel": {
+        "claude-fable-5-2": {
+          "input": 172,
+          "output": 69619,
+          "cacheWrite": 404843,
+          "cacheRead": 15133062
+        }
+      },
+      "tools": {
+        "ToolSearch": 5,
+        "mcp__ccd_turn__update_plan": 19,
+        "EnterWorktree": 1,
+        "Bash": 51,
+        "Read": 27,
+        "Write": 15,
+        "PowerShell": 12,
+        "Edit": 44,
+        "Grep": 4,
+        "Glob": 1,
+        "mcp__ccd_pr__get_status": 2,
+        "SendUserFile": 4,
+        "mcp__ccd_turn__wrap_up": 5,
+        "mcp__pinboard__update": 10,
+        "mcp__ccd_session_mgmt__list_sessions": 1,
+        "mcp__ccd_session_mgmt__archive_session": 2
+      },
+      "fileHashes": [
+        "76dbc244a508",
+        "402daf438ff8",
+        "72060a81eb00",
+        "e20af37546e6",
+        "3358eb09f9bd",
+        "035be74f9c5f",
+        "e305d9576e69",
+        "b1a334348770",
+        "fd4ac885e8cf",
+        "5fcc70bc97a1",
+        "0860a8452b5d",
+        "f2aa0d168967",
+        "b5bcbc53c14f",
+        "4c2cede0a0c1",
+        "00d17c98cd0b",
+        "b161fa6093ef",
+        "5d5e169f045f",
+        "b73d8acc38ed",
+        "352e137d6c77",
+        "8e40ffad9137",
+        "05ade71456cd",
+        "1400477a98ce",
+        "489fed178e9b",
+        "bf8fca0c0d1e",
+        "89c620053583",
+        "1228a9fac655",
+        "c9e077174fa3",
+        "5620f3ffc4a8",
+        "f07c0020606e",
+        "24e4740b14de",
+        "e0bd8821c8a3",
+        "912b9e2c8b7e",
+        "9fc23504c8f7",
+        "8d611e5f3a3d",
+        "07cbb7417add",
+        "c1a6cec5dbc3"
+      ],
+      "branchHashes": [
+        "0d6e4079e367",
+        "0b3869dd00b7",
+        "74947873d0e4"
+      ],
+      "prCount": 2,
+      "skills": {},
+      "archivedAt": "2026-12-03T13:11:49.739Z",
+      "countedPerMessageId": true
+    },
+    "63723c3e-7cb3-4c8a-89e2-c291d038fe1c": {
+      "intervals": [
+        [
+          1796290404636,
+          1796290772057
+        ],
+        [
+          1796301876809,
+          1796301971630
+        ]
+      ],
+      "projectKey": "git:d10143ad3128e919bef93e310937b12bbbb9a7ea",
+      "projectName": "milk-me-not",
+      "firstSeen": "2026-12-03T09:33:24.636Z",
+      "lastSeen": "2026-12-03T12:46:11.630Z",
+      "activeMs": 462242,
+      "days": [
+        "2026-12-03"
+      ],
+      "prompts": 2,
+      "assistantMessages": 24,
+      "compactions": 0,
+      "apiErrors": 0,
+      "webSearches": 0,
+      "webFetches": 0,
+      "totals": {
+        "input": 64,
+        "output": 18075,
+        "cacheWrite": 526732,
+        "cacheRead": 3181284
+      },
+      "byModel": {
+        "claude-opus-5-5": {
+          "input": 64,
+          "output": 18075,
+          "cacheWrite": 526732,
+          "cacheRead": 3181284
+        }
+      },
+      "tools": {
+        "mcp__ccd_turn__update_plan": 3,
+        "ToolSearch": 4,
+        "Bash": 23,
+        "EnterWorktree": 1,
+        "mcp__pinboard__update": 6,
+        "Write": 5,
+        "mcp__ccd_pr__get_status": 1,
+        "mcp__ccd_session_mgmt__archive_session": 2
+      },
+      "fileHashes": [
+        "28abb5f000a0",
+        "7b79ab4f5f66",
+        "d0562838d4f7",
+        "f67ff527b7c7",
+        "3282f5c97544"
+      ],
+      "branchHashes": [
+        "0d6e4079e367",
+        "86679a3b524a"
+      ],
+      "prCount": 1,
+      "skills": {},
+      "archivedAt": "2026-12-03T13:11:49.739Z",
+      "countedPerMessageId": true
+    },
+    "af9b0af7-ea46-4ae8-b5e0-ccea0e57564c": {
+      "intervals": [
+        [
+          1796066129712,
+          1796067047933
+        ],
+        [
+          1796068367630,
+          1796068373560
+        ],
+        [
+          1796069281278,
+          1796069293516
+        ]
+      ],
+      "projectKey": "git:d10143ad3128e919bef93e310937b12bbbb9a7ea",
+      "projectName": "milk-me-not",
+      "firstSeen": "2026-11-30T19:15:29.712Z",
+      "lastSeen": "2026-11-30T20:08:13.516Z",
+      "activeMs": 936389,
+      "days": [
+        "2026-11-30"
+      ],
+      "prompts": 8,
+      "assistantMessages": 48,
+      "compactions": 0,
+      "apiErrors": 0,
+      "webSearches": 0,
+      "webFetches": 0,
+      "totals": {
+        "input": 114,
+        "output": 27588,
+        "cacheWrite": 198541,
+        "cacheRead": 7539369
+      },
+      "byModel": {
+        "claude-fable-5-2": {
+          "input": 114,
+          "output": 27588,
+          "cacheWrite": 198541,
+          "cacheRead": 7539369
+        }
+      },
+      "tools": {
+        "Skill": 1,
+        "mcp__ccd_turn__update_plan": 6,
+        "ToolSearch": 5,
+        "EnterWorktree": 1,
+        "Glob": 3,
+        "Grep": 18,
+        "PowerShell": 9,
+        "Read": 21,
+        "mcp__pinboard__update": 8,
+        "Edit": 8,
+        "Write": 5,
+        "SendUserFile": 2,
+        "Bash": 1,
+        "mcp__ccd_pr__get_status": 1,
+        "mcp__ccd_session__mark_chapter": 1,
+        "mcp__ccd_session__start_session": 3,
+        "mcp__ccd_session_mgmt__archive_session": 2
+      },
+      "fileHashes": [
+        "cebb46ef7a4b",
+        "6471e7deaad2",
+        "ad26a7b45fef",
+        "2d5172fbd298",
+        "4c3422b03000",
+        "beeed26b9f49",
+        "bcbfee08274f",
+        "3da490dfe6a8",
+        "98a5f428a66c",
+        "1408b472063d",
+        "20970c020f38",
+        "a051abce553e",
+        "176f355331dc",
+        "7f7d1ca1187a",
+        "77968188125b",
+        "2a7e872496d8",
+        "5906adef61ed",
+        "a937e86f0b1f",
+        "ee5c235ca62b",
+        "94ca9db19d69",
+        "17559992761b",
+        "64347140da6d",
+        "e21adf0d14e0",
+        "fa27cabe498d",
+        "b08c9eeeeff8",
+        "5eaa0796ded8"
+      ],
+      "branchHashes": [
+        "0d6e4079e367",
+        "bb757c25f3f1"
+      ],
+      "prCount": 1,
+      "skills": {
+        "superpowers:brainstorming": 23
+      },
+      "archivedAt": "2026-12-03T13:11:49.739Z",
+      "countedPerMessageId": true
+    },
+    "17bf4122-57f6-49ad-8f2a-07f27cfcf8bc": {
+      "intervals": [
+        [
+          1795505928849,
+          1795506148489
+        ],
+        [
+          1795516925154,
+          1795517374838
+        ]
+      ],
+      "projectKey": "git:d31ecebdae6a82965f89edfb16d2c1be0f710c01",
+      "projectName": "peter-and-co",
+      "firstSeen": "2026-11-24T07:38:48.849Z",
+      "lastSeen": "2026-11-24T10:49:34.838Z",
+      "activeMs": 669324,
+      "days": [
+        "2026-11-24"
+      ],
+      "prompts": 4,
+      "assistantMessages": 41,
+      "compactions": 0,
+      "apiErrors": 0,
+      "webSearches": 0,
+      "webFetches": 0,
+      "totals": {
+        "input": 86,
+        "output": 15744,
+        "cacheWrite": 253709,
+        "cacheRead": 4314915
+      },
+      "byModel": {
+        "claude-opus-5-5": {
+          "input": 86,
+          "output": 15744,
+          "cacheWrite": 253709,
+          "cacheRead": 4314915
+        }
+      },
+      "tools": {
+        "mcp__ccd_turn__update_plan": 2,
+        "Bash": 2,
+        "mcp__Claude_Browser__browser_batch": 19,
+        "mcp__Claude_Browser__find": 2,
+        "mcp__Claude_Browser__javascript_tool": 1,
+        "mcp__Claude_Browser__computer": 2,
+        "Write": 1,
+        "mcp__ccd_turn__wrap_up": 4,
+        "Grep": 2,
+        "Edit": 4,
+        "Read": 1
+      },
+      "fileHashes": [
+        "32bc551c273d",
+        "563769156b5d"
+      ],
+      "branchHashes": [
+        "fc613b4dfd67"
+      ],
+      "prCount": 0,
+      "skills": {},
+      "archivedAt": "2026-12-03T13:11:49.739Z",
+      "countedPerMessageId": true
+    },
+    "22e7e349-00f3-473f-a338-bd9f5c5523db": {
+      "intervals": [
+        [
+          1795425152154,
+          1795425812481
+        ],
+        [
+          1795434724824,
+          1795434733647
+        ],
+        [
+          1795457893932,
+          1795457964995
+        ],
+        [
+          1795505343267,
+          1795505973053
+        ]
+      ],
+      "projectKey": "git:d31ecebdae6a82965f89edfb16d2c1be0f710c01",
+      "projectName": "peter-and-co",
+      "firstSeen": "2026-11-23T09:12:32.154Z",
+      "lastSeen": "2026-11-24T07:39:33.053Z",
+      "activeMs": 1369999,
+      "days": [
+        "2026-11-23",
+        "2026-11-24"
+      ],
+      "prompts": 14,
+      "assistantMessages": 56,
+      "compactions": 0,
+      "apiErrors": 0,
+      "webSearches": 0,
+      "webFetches": 0,
+      "totals": {
+        "input": 158,
+        "output": 19673,
+        "cacheWrite": 448106,
+        "cacheRead": 7666442
+      },
+      "byModel": {
+        "claude-opus-5-5": {
+          "input": 158,
+          "output": 19673,
+          "cacheWrite": 448106,
+          "cacheRead": 7666442
+        }
+      },
+      "tools": {
+        "mcp__ccd_turn__update_plan": 1,
+        "Bash": 5,
+        "Grep": 2,
+        "Read": 2,
+        "mcp__ccd_turn__wrap_up": 3,
+        "ToolSearch": 5,
+        "mcp__pinboard__update": 5,
+        "mcp__mcp-registry__search_mcp_registry": 1,
+        "Skill": 1,
+        "mcp__claude-in-chrome__tabs_context_mcp": 3,
+        "mcp__Claude_Browser__preview_start": 1,
+        "mcp__Claude_Browser__get_page_text": 1,
+        "mcp__claude-in-chrome__navigate": 1,
+        "mcp__claude-in-chrome__get_page_text": 1,
+        "mcp__claude-in-chrome__tabs_close_mcp": 1,
+        "mcp__Claude_Browser__browser_batch": 6,
+        "mcp__Claude_Browser__computer": 1,
+        "mcp__scheduled-tasks__create_scheduled_task": 1,
+        "mcp__scheduled-tasks__list_scheduled_tasks": 1,
+        "mcp__scheduled-tasks__run_scheduled_task": 1
+      },
+      "fileHashes": [
+        "cebed2726d2f"
+      ],
+      "branchHashes": [
+        "fc613b4dfd67",
+        "976910927c54",
+        "366f207f6038",
+        "7588fa67ed96"
+      ],
+      "prCount": 0,
+      "skills": {
+        "anthropic-skills:chrome-browser": 9
+      },
+      "archivedAt": "2026-12-03T13:11:49.739Z",
+      "countedPerMessageId": true
+    },
+    "2b06d90b-3464-471c-a876-175470ce2b93": {
+      "intervals": [
+        [
+          1794250151039,
+          1794250773136
+        ]
+      ],
+      "projectKey": "git:d31ecebdae6a82965f89edfb16d2c1be0f710c01",
+      "projectName": "peter-and-co",
+      "firstSeen": "2026-11-09T18:49:11.039Z",
+      "lastSeen": "2026-11-09T18:59:33.136Z",
+      "activeMs": 622097,
+      "days": [
+        "2026-11-09"
+      ],
+      "prompts": 5,
+      "assistantMessages": 36,
+      "compactions": 0,
+      "apiErrors": 0,
+      "webSearches": 0,
+      "webFetches": 0,
+      "totals": {
+        "input": 84,
+        "output": 9080,
+        "cacheWrite": 113440,
+        "cacheRead": 3583345
+      },
+      "byModel": {
+        "claude-sonnet-5-5": {
+          "input": 84,
+          "output": 9080,
+          "cacheWrite": 113440,
+          "cacheRead": 3583345
+        }
+      },
+      "tools": {
+        "mcp__ccd_turn__update_plan": 1,
+        "Grep": 6,
+        "Read": 6,
+        "Edit": 3,
+        "mcp__Claude_Browser__preview_start": 1,
+        "mcp__Claude_Browser__navigate": 2,
+        "mcp__Claude_Browser__javascript_tool": 4,
+        "mcp__Claude_Browser__preview_logs": 1,
+        "mcp__Claude_Browser__read_network_requests": 1,
+        "mcp__Claude_Browser__read_console_messages": 1,
+        "mcp__ccd_turn__wrap_up": 1,
+        "mcp__plugin_sanity_Sanity__query_documents": 2,
+        "mcp__pinboard__update": 2,
+        "mcp__plugin_sanity_Sanity__patch_documents": 3,
+        "ToolSearch": 1,
+        "mcp__plugin_sanity_Sanity__publish_documents": 1,
+        "Bash": 1,
+        "mcp__ccd_session_mgmt__archive_session": 2
+      },
+      "fileHashes": [
+        "cebed2726d2f"
+      ],
+      "branchHashes": [
+        "fc613b4dfd67"
+      ],
+      "prCount": 0,
+      "skills": {},
+      "archivedAt": "2026-12-03T13:11:49.739Z",
+      "countedPerMessageId": true
+    },
+    "36448a50-396c-4dca-aec2-4c6c00faa0fd": {
+      "intervals": [
+        [
+          1795436591638,
+          1795436595484
+        ],
+        [
+          1795451108466,
+          1795451527025
+        ],
+        [
+          1795457841262,
+          1795458016491
+        ],
+        [
+          1795504905124,
+          1795506019857
+        ],
+        [
+          1795516835938,
+          1795518128868
+        ]
+      ],
+      "projectKey": "git:d31ecebdae6a82965f89edfb16d2c1be0f710c01",
+      "projectName": "peter-and-co",
+      "firstSeen": "2026-11-23T12:23:11.638Z",
+      "lastSeen": "2026-11-24T11:02:08.868Z",
+      "activeMs": 3005297,
+      "days": [
+        "2026-11-23",
+        "2026-11-24"
+      ],
+      "prompts": 24,
+      "assistantMessages": 148,
+      "compactions": 0,
+      "apiErrors": 2,
+      "webSearches": 0,
+      "webFetches": 0,
+      "totals": {
+        "input": 358,
+        "output": 37373,
+        "cacheWrite": 401786,
+        "cacheRead": 20979904
+      },
+      "byModel": {
+        "<synthetic>": {
+          "input": 0,
+          "output": 0,
+          "cacheWrite": 0,
+          "cacheRead": 0
+        },
+        "claude-opus-5-5": {
+          "input": 358,
+          "output": 37373,
+          "cacheWrite": 401786,
+          "cacheRead": 20979904
+        }
+      },
+      "tools": {
+        "Skill": 1,
+        "mcp__ccd_turn__update_plan": 6,
+        "Bash": 48,
+        "Edit": 1,
+        "mcp__ccd_turn__wrap_up": 11,
+        "ToolSearch": 4,
+        "mcp__pinboard__update": 16,
+        "mcp__plugin_sanity_Sanity__create_documents": 2,
+        "mcp__plugin_sanity_Sanity__patch_documents": 2,
+        "mcp__plugin_sanity_Sanity__publish_documents": 3,
+        "mcp__Claude_Browser__preview_start": 1,
+        "mcp__Claude_Browser__navigate": 6,
+        "mcp__Claude_Browser__javascript_tool": 20,
+        "mcp__Claude_Browser__computer": 5,
+        "mcp__Claude_Browser__read_network_requests": 2,
+        "mcp__Claude_Browser__find": 1,
+        "mcp__Claude_Browser__browser_batch": 3,
+        "mcp__Claude_Browser__read_console_messages": 1,
+        "mcp__plugin_sanity_Sanity__unpublish_documents": 1,
+        "mcp__plugin_sanity_Sanity__discard_drafts": 1
+      },
+      "fileHashes": [
+        "cebed2726d2f"
+      ],
+      "branchHashes": [
+        "fc613b4dfd67",
+        "976910927c54",
+        "366f207f6038",
+        "7588fa67ed96"
+      ],
+      "prCount": 3,
+      "skills": {
+        "portfolio-updater": 11
+      },
+      "archivedAt": "2026-12-03T13:11:49.739Z",
+      "countedPerMessageId": true
+    },
+    "39572ba6-cc4b-435c-a322-1d388e17c6fa": {
+      "intervals": [
+        [
+          1796112341074,
+          1796112764090
+        ]
+      ],
+      "projectKey": "git:d31ecebdae6a82965f89edfb16d2c1be0f710c01",
+      "projectName": "peter-and-co",
+      "firstSeen": "2026-12-01T08:05:41.074Z",
+      "lastSeen": "2026-12-01T08:12:44.090Z",
+      "activeMs": 423016,
+      "days": [
+        "2026-12-01"
+      ],
+      "prompts": 1,
+      "assistantMessages": 28,
+      "compactions": 0,
+      "apiErrors": 0,
+      "webSearches": 0,
+      "webFetches": 0,
+      "totals": {
+        "input": 56,
+        "output": 12329,
+        "cacheWrite": 137411,
+        "cacheRead": 3175814
+      },
+      "byModel": {
+        "claude-opus-5-5": {
+          "input": 56,
+          "output": 12329,
+          "cacheWrite": 137411,
+          "cacheRead": 3175814
+        }
+      },
+      "tools": {
+        "mcp__ccd_turn__update_plan": 1,
+        "Bash": 2,
+        "mcp__Claude_Browser__browser_batch": 12,
+        "mcp__Claude_Browser__get_page_text": 2,
+        "mcp__Claude_Browser__computer": 6,
+        "mcp__Claude_Browser__javascript_tool": 7,
+        "mcp__Claude_Browser__navigate": 1,
+        "mcp__Claude_Browser__find": 2,
+        "Write": 1,
+        "mcp__ccd_turn__wrap_up": 1
+      },
+      "fileHashes": [
+        "4cf55a470649"
+      ],
+      "branchHashes": [
+        "fc613b4dfd67"
+      ],
+      "prCount": 0,
+      "skills": {},
+      "archivedAt": "2026-12-03T13:11:49.739Z",
+      "countedPerMessageId": true
+    },
+    "c3cd458b-a142-4639-b4bf-016868ed529b": {
+      "intervals": [
+        [
+          1796115669849,
+          1796115677470
+        ],
+        [
+          1796118609256,
+          1796118609284
+        ],
+        [
+          1796283105207,
+          1796283125438
+        ],
+        [
+          1796286020536,
+          1796286020563
+        ],
+        [
+          1796290521868,
+          1796290538256
+        ],
+        [
+          1796293460426,
+          1796293460451
+        ],
+        [
+          1796303491605,
+          1796303508055
+        ]
+      ],
+      "projectKey": "git:d31ecebdae6a82965f89edfb16d2c1be0f710c01",
+      "projectName": "peter-and-co",
+      "firstSeen": "2026-12-01T09:01:09.849Z",
+      "lastSeen": "2026-12-03T13:11:48.055Z",
+      "activeMs": 60770,
+      "days": [
+        "2026-12-01",
+        "2026-12-03"
+      ],
+      "prompts": 4,
+      "assistantMessages": 9,
+      "compactions": 0,
+      "apiErrors": 0,
+      "webSearches": 0,
+      "webFetches": 0,
+      "totals": {
+        "input": 16,
+        "output": 2829,
+        "cacheWrite": 472688,
+        "cacheRead": 249881
+      },
+      "byModel": {
+        "claude-opus-5-5": {
+          "input": 16,
+          "output": 2829,
+          "cacheWrite": 472688,
+          "cacheRead": 249881
+        },
+        "<synthetic>": {
+          "input": 0,
+          "output": 0,
+          "cacheWrite": 0,
+          "cacheRead": 0
+        }
+      },
+      "tools": {
+        "mcp__ccd_turn__update_plan": 4,
+        "Bash": 3,
+        "PowerShell": 2,
+        "Read": 3
+      },
+      "fileHashes": [
+        "0158cc74c694",
+        "41d8a8a29622",
+        "ba4b07a49d43"
+      ],
+      "branchHashes": [
+        "453919dfbb1d"
+      ],
+      "prCount": 0,
+      "skills": {},
+      "archivedAt": "2026-12-03T13:11:49.739Z",
       "countedPerMessageId": true
     }
   }

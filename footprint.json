@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-09T18:45:06.074Z",
+  "generatedAt": "2026-12-03T13:13:15.009Z",
   "source": "claude-code-session-logs",
   "disclaimer": "All figures are a measured floor, not a total. Only Claude Code usage is counted, and only sessions this archive recorded before their logs were deleted. Work in other tools is not included.",
   "methodology": {
@@ -54,38 +54,39 @@
       "manualSources": [],
       "combined": null,
       "measured": {
-        "prompts": 1093,
-        "assistantMessages": 14188,
-        "sessions": 143,
+        "prompts": 1227,
+        "assistantMessages": 15749,
+        "sessions": 158,
         "sessionsRetainedFromDeletedLogs": 4,
-        "activeHours": 69.8,
-        "calendarDays": 49,
+        "activeHours": 76.7,
+        "calendarDays": 55,
         "firstSeen": "2026-07-24",
-        "lastSeen": "2026-11-08"
+        "lastSeen": "2026-12-03"
       },
       "tokens": {
-        "output": 8813275,
-        "input": 29854,
-        "cacheWrite": 98062776,
-        "cacheRead": 6183800075,
-        "total": 6290705980,
+        "output": 9846166,
+        "input": 33364,
+        "cacheWrite": 104993721,
+        "cacheRead": 6540715007,
+        "total": 6655588258,
         "cacheReadShare": 98.3
       },
       "work": {
-        "toolCalls": 14429,
-        "edits": 1419,
-        "bashCommands": 5003,
-        "filesTouched": 331,
-        "branches": 141,
-        "prs": 142,
+        "toolCalls": 16304,
+        "edits": 1580,
+        "bashCommands": 5724,
+        "filesTouched": 418,
+        "branches": 143,
+        "prs": 143,
         "webSearches": 0,
-        "compactions": 24,
-        "apiErrors": 20
+        "compactions": 40,
+        "apiErrors": 23
       },
       "models": {
         "claude-sonnet-5": 2882624089,
         "claude-opus-5": 2566574580,
-        "claude-opus-5-5": 797838925,
+        "claude-opus-5-5": 1103510694,
+        "claude-fable-5-2": 59210509,
         "claude-sonnet-5-5": 19056938,
         "claude-haiku-4-5-20251001": 14910305,
         "claude-opus-4-7": 9701143,
@@ -94,31 +95,36 @@
       "skills": {
         "artifact-design": 5,
         "fewer-permission-prompts": 14,
-        "superpowers:brainstorming": 20,
+        "superpowers:brainstorming": 40,
         "ecc:llm-trading-agent-security": 2,
         "claude-api": 2,
-        "superpowers:writing-plans": 20,
+        "superpowers:writing-plans": 263,
         "superpowers:subagent-driven-development": 83,
-        "superpowers:systematic-debugging": 38
+        "superpowers:systematic-debugging": 59,
+        "dataviz": 59,
+        "superpowers:executing-plans": 75,
+        "anthropic-skills:chrome-browser": 106
       },
       "pricing": {
-        "equivalentListPriceUSD": 2545.77,
-        "unpricedModels": []
+        "equivalentListPriceUSD": 2650.71,
+        "unpricedModels": [
+          "claude-fable-5-2"
+        ]
       },
       "emissions": {
         "gramsCO2e": {
-          "floor": 16066,
-          "midpoint": 229901.7,
-          "ceiling": 1848287.8
+          "floor": 18421,
+          "midpoint": 249113,
+          "ceiling": 1988905.5
         },
         "headline": {
-          "kgCO2e": 229.9,
-          "kmDriven": 1916,
-          "kettleBoils": 15327,
-          "phoneCharges": 127723
+          "kgCO2e": 249.1,
+          "kmDriven": 2076,
+          "kettleBoils": 16608,
+          "phoneCharges": 138396
         },
         "caveats": [
-          "Range spans 115x between floor and ceiling; the variable is how cache reads are weighted.",
+          "Range spans 108x between floor and ceiling; the variable is how cache reads are weighted.",
           "Opus/Fable emission factors are extrapolated by parameter ratio, not measured.",
           "Base factors: Jegham et al. 2025 (Sonnet-class, via the claude-carbon project)."
         ]
@@ -126,9 +132,9 @@
       "coverage": {
         "tool": "claude-code",
         "measuredFrom": "2026-07-24",
-        "measuredTo": "2026-11-08",
+        "measuredTo": "2026-12-03",
         "isFloor": true,
-        "sessionsMeasured": 143,
+        "sessionsMeasured": 158,
         "sessionsRetainedFromDeletedLogs": 4,
         "unmeasured": [
           "Sessions deleted before this archive first recorded them.",
@@ -136,108 +142,9 @@
           "Any work done outside an AI coding tool entirely."
         ],
         "firstCommitDate": "2026-03-14",
-        "totalCommits": 523,
+        "totalCommits": 574,
         "commitsBeforeMeasuredWindow": 12,
         "commitCoveragePct": 98
-      }
-    },
-    {
-      "name": "peter-and-co",
-      "manualSources": [],
-      "combined": null,
-      "measured": {
-        "prompts": 732,
-        "assistantMessages": 7701,
-        "sessions": 20,
-        "sessionsRetainedFromDeletedLogs": 2,
-        "activeHours": 47.2,
-        "calendarDays": 47,
-        "firstSeen": "2026-06-12",
-        "lastSeen": "2026-11-09"
-      },
-      "tokens": {
-        "output": 5688826,
-        "input": 51732,
-        "cacheWrite": 60729977,
-        "cacheRead": 3328021516,
-        "total": 3394492051,
-        "cacheReadShare": 98
-      },
-      "work": {
-        "toolCalls": 7161,
-        "edits": 763,
-        "bashCommands": 2845,
-        "filesTouched": 325,
-        "branches": 122,
-        "prs": 127,
-        "webSearches": 0,
-        "compactions": 10,
-        "apiErrors": 15
-      },
-      "models": {
-        "claude-opus-5": 2708518729,
-        "claude-sonnet-5": 428881723,
-        "claude-opus-4-8": 154467195,
-        "claude-fable-5": 53456069,
-        "claude-opus-5-5": 44661370,
-        "claude-sonnet-4-6": 2670570,
-        "claude-sonnet-5-5": 1809056,
-        "claude-haiku-5-5": 27339,
-        "<synthetic>": 0
-      },
-      "skills": {
-        "gauntlet-loop": 2,
-        "artifact-design": 6,
-        "design": 108,
-        "artifact-capabilities": 33,
-        "frontend-design": 45,
-        "design-review": 39,
-        "portfolio-updater": 54,
-        "anthropic-skills:schedule": 5,
-        "claude-api": 7,
-        "update-config": 19,
-        "anthropic-skills:pptx": 66,
-        "commit-commands:clean_gone": 26,
-        "anthropic-skills:built-in-browser": 144
-      },
-      "pricing": {
-        "equivalentListPriceUSD": 1993.16,
-        "unpricedModels": []
-      },
-      "emissions": {
-        "gramsCO2e": {
-          "floor": 12381,
-          "midpoint": 154662.7,
-          "ceiling": 1217878.1
-        },
-        "headline": {
-          "kgCO2e": 154.7,
-          "kmDriven": 1289,
-          "kettleBoils": 10311,
-          "phoneCharges": 85924
-        },
-        "caveats": [
-          "Range spans 98x between floor and ceiling; the variable is how cache reads are weighted.",
-          "Opus/Fable emission factors are extrapolated by parameter ratio, not measured.",
-          "Base factors: Jegham et al. 2025 (Sonnet-class, via the claude-carbon project)."
-        ]
-      },
-      "coverage": {
-        "tool": "claude-code",
-        "measuredFrom": "2026-06-12",
-        "measuredTo": "2026-11-09",
-        "isFloor": true,
-        "sessionsMeasured": 20,
-        "sessionsRetainedFromDeletedLogs": 2,
-        "unmeasured": [
-          "Sessions deleted before this archive first recorded them.",
-          "Any work done in other tools (Lovable, Antigravity, Cursor, OpenCode, ...).",
-          "Any work done outside an AI coding tool entirely."
-        ],
-        "firstCommitDate": "2026-04-20",
-        "totalCommits": 227,
-        "commitsBeforeMeasuredWindow": 73,
-        "commitCoveragePct": 68
       }
     },
     {
@@ -255,7 +162,7 @@
         }
       ],
       "combined": {
-        "prompts": 2973,
+        "prompts": 3215,
         "tools": [
           "Claude Code",
           "Lovable"
@@ -268,39 +175,41 @@
         }
       },
       "measured": {
-        "prompts": 658,
-        "assistantMessages": 8804,
-        "sessions": 30,
+        "prompts": 900,
+        "assistantMessages": 11206,
+        "sessions": 55,
         "sessionsRetainedFromDeletedLogs": 3,
-        "activeHours": 43.7,
-        "calendarDays": 34,
+        "activeHours": 52.8,
+        "calendarDays": 43,
         "firstSeen": "2026-07-24",
-        "lastSeen": "2026-11-01"
+        "lastSeen": "2026-12-03"
       },
       "tokens": {
-        "output": 6124454,
-        "input": 80199,
-        "cacheWrite": 53666910,
-        "cacheRead": 3157764089,
-        "total": 3217635652,
-        "cacheReadShare": 98.1
+        "output": 7498016,
+        "input": 85557,
+        "cacheWrite": 65955426,
+        "cacheRead": 3592076882,
+        "total": 3665615881,
+        "cacheReadShare": 98
       },
       "work": {
-        "toolCalls": 8883,
-        "edits": 882,
-        "bashCommands": 5021,
-        "filesTouched": 892,
-        "branches": 110,
-        "prs": 166,
+        "toolCalls": 11829,
+        "edits": 1169,
+        "bashCommands": 6179,
+        "filesTouched": 1146,
+        "branches": 148,
+        "prs": 203,
         "webSearches": 0,
-        "compactions": 8,
-        "apiErrors": 17
+        "compactions": 28,
+        "apiErrors": 20
       },
       "models": {
-        "claude-opus-5": 2992584395,
+        "claude-opus-5": 3177487596,
+        "claude-opus-5-5": 258854786,
         "claude-sonnet-5": 160881007,
-        "claude-opus-5-5": 62761158,
+        "claude-fable-5-2": 66809916,
         "claude-opus-4-7": 1409092,
+        "claude-haiku-5-5": 173484,
         "<synthetic>": 0
       },
       "skills": {
@@ -312,26 +221,35 @@
         "design": 38,
         "artifact-capabilities": 24,
         "claude-md-management:revise-claude-md": 44,
-        "ecc:remotion-video-creation": 56
+        "ecc:remotion-video-creation": 56,
+        "superpowers:systematic-debugging": 38,
+        "artifact-diagramming": 14,
+        "anthropic-skills:chrome-browser": 90,
+        "portfolio-updater": 7,
+        "superpowers:brainstorming": 40,
+        "superpowers:writing-plans": 18,
+        "superpowers:executing-plans": 113
       },
       "pricing": {
-        "equivalentListPriceUSD": 1970.09,
-        "unpricedModels": []
+        "equivalentListPriceUSD": 2180.33,
+        "unpricedModels": [
+          "claude-fable-5-2"
+        ]
       },
       "emissions": {
         "gramsCO2e": {
-          "floor": 12963.7,
-          "midpoint": 154482.1,
-          "ceiling": 1202937.2
+          "floor": 16086,
+          "midpoint": 179925.5,
+          "ceiling": 1375722.2
         },
         "headline": {
-          "kgCO2e": 154.5,
-          "kmDriven": 1287,
-          "kettleBoils": 10299,
-          "phoneCharges": 85823
+          "kgCO2e": 179.9,
+          "kmDriven": 1499,
+          "kettleBoils": 11995,
+          "phoneCharges": 99959
         },
         "caveats": [
-          "Range spans 93x between floor and ceiling; the variable is how cache reads are weighted.",
+          "Range spans 86x between floor and ceiling; the variable is how cache reads are weighted.",
           "Opus/Fable emission factors are extrapolated by parameter ratio, not measured.",
           "Base factors: Jegham et al. 2025 (Sonnet-class, via the claude-carbon project)."
         ]
@@ -339,9 +257,9 @@
       "coverage": {
         "tool": "claude-code",
         "measuredFrom": "2026-07-24",
-        "measuredTo": "2026-11-01",
+        "measuredTo": "2026-12-03",
         "isFloor": true,
-        "sessionsMeasured": 30,
+        "sessionsMeasured": 55,
         "sessionsRetainedFromDeletedLogs": 3,
         "unmeasured": [
           "Sessions deleted before this archive first recorded them.",
@@ -349,9 +267,109 @@
           "Any work done outside an AI coding tool entirely."
         ],
         "firstCommitDate": "2025-02-02",
-        "totalCommits": 3295,
+        "totalCommits": 3396,
         "commitsBeforeMeasuredWindow": 2943,
-        "commitCoveragePct": 11
+        "commitCoveragePct": 13
+      }
+    },
+    {
+      "name": "peter-and-co",
+      "manualSources": [],
+      "combined": null,
+      "measured": {
+        "prompts": 787,
+        "assistantMessages": 8036,
+        "sessions": 26,
+        "sessionsRetainedFromDeletedLogs": 2,
+        "activeHours": 48.6,
+        "calendarDays": 51,
+        "firstSeen": "2026-06-12",
+        "lastSeen": "2026-12-03"
+      },
+      "tokens": {
+        "output": 5791938,
+        "input": 52530,
+        "cacheWrite": 62669303,
+        "cacheRead": 3371239478,
+        "total": 3439753249,
+        "cacheReadShare": 98
+      },
+      "work": {
+        "toolCalls": 7478,
+        "edits": 773,
+        "bashCommands": 2913,
+        "filesTouched": 329,
+        "branches": 126,
+        "prs": 131,
+        "webSearches": 0,
+        "compactions": 10,
+        "apiErrors": 17
+      },
+      "models": {
+        "claude-opus-5": 2708518729,
+        "claude-sonnet-5": 428881723,
+        "claude-opus-4-8": 154467195,
+        "claude-opus-5-5": 86216619,
+        "claude-fable-5": 53456069,
+        "claude-sonnet-5-5": 5515005,
+        "claude-sonnet-4-6": 2670570,
+        "claude-haiku-5-5": 27339,
+        "<synthetic>": 0
+      },
+      "skills": {
+        "gauntlet-loop": 2,
+        "artifact-design": 6,
+        "design": 108,
+        "artifact-capabilities": 33,
+        "frontend-design": 45,
+        "design-review": 39,
+        "portfolio-updater": 65,
+        "anthropic-skills:schedule": 5,
+        "claude-api": 7,
+        "update-config": 19,
+        "anthropic-skills:pptx": 66,
+        "commit-commands:clean_gone": 26,
+        "anthropic-skills:built-in-browser": 144,
+        "anthropic-skills:chrome-browser": 9
+      },
+      "pricing": {
+        "equivalentListPriceUSD": 2012.83,
+        "unpricedModels": []
+      },
+      "emissions": {
+        "gramsCO2e": {
+          "floor": 12605.8,
+          "midpoint": 157356.2,
+          "ceiling": 1234560.5
+        },
+        "headline": {
+          "kgCO2e": 157.4,
+          "kmDriven": 1311,
+          "kettleBoils": 10490,
+          "phoneCharges": 87420
+        },
+        "caveats": [
+          "Range spans 98x between floor and ceiling; the variable is how cache reads are weighted.",
+          "Opus/Fable emission factors are extrapolated by parameter ratio, not measured.",
+          "Base factors: Jegham et al. 2025 (Sonnet-class, via the claude-carbon project)."
+        ]
+      },
+      "coverage": {
+        "tool": "claude-code",
+        "measuredFrom": "2026-06-12",
+        "measuredTo": "2026-12-03",
+        "isFloor": true,
+        "sessionsMeasured": 26,
+        "sessionsRetainedFromDeletedLogs": 2,
+        "unmeasured": [
+          "Sessions deleted before this archive first recorded them.",
+          "Any work done in other tools (Lovable, Antigravity, Cursor, OpenCode, ...).",
+          "Any work done outside an AI coding tool entirely."
+        ],
+        "firstCommitDate": "2026-04-20",
+        "totalCommits": 236,
+        "commitsBeforeMeasuredWindow": 73,
+        "commitCoveragePct": 69
       }
     },
     {
@@ -359,37 +377,37 @@
       "manualSources": [],
       "combined": null,
       "measured": {
-        "prompts": 471,
-        "assistantMessages": 4516,
+        "prompts": 475,
+        "assistantMessages": 4535,
         "sessions": 8,
         "sessionsRetainedFromDeletedLogs": 3,
-        "activeHours": 29.1,
-        "calendarDays": 36,
+        "activeHours": 29.2,
+        "calendarDays": 38,
         "firstSeen": "2026-06-12",
-        "lastSeen": "2026-09-20"
+        "lastSeen": "2026-11-26"
       },
       "tokens": {
-        "output": 3460658,
-        "input": 75059,
-        "cacheWrite": 43630550,
-        "cacheRead": 1532249266,
-        "total": 1579415533,
+        "output": 3472447,
+        "input": 75099,
+        "cacheWrite": 44413610,
+        "cacheRead": 1545588994,
+        "total": 1593550150,
         "cacheReadShare": 97
       },
       "work": {
-        "toolCalls": 4486,
+        "toolCalls": 4501,
         "edits": 884,
-        "bashCommands": 1567,
+        "bashCommands": 1572,
         "filesTouched": 269,
         "branches": 53,
         "prs": 63,
         "webSearches": 0,
-        "compactions": 20,
+        "compactions": 22,
         "apiErrors": 17
       },
       "models": {
         "claude-sonnet-5": 1001600060,
-        "claude-opus-5": 414519024,
+        "claude-opus-5": 428653641,
         "claude-opus-4-8": 101823009,
         "claude-sonnet-4-6": 60627799,
         "claude-fable-5": 845641,
@@ -405,23 +423,23 @@
         "superpowers:systematic-debugging": 39
       },
       "pricing": {
-        "equivalentListPriceUSD": 677.08,
+        "equivalentListPriceUSD": 688.94,
         "unpricedModels": []
       },
       "emissions": {
         "gramsCO2e": {
-          "floor": 5819.5,
-          "midpoint": 57165.7,
-          "ceiling": 403204.2
+          "floor": 5846.4,
+          "midpoint": 58071.5,
+          "ceiling": 408597.8
         },
         "headline": {
-          "kgCO2e": 57.2,
-          "kmDriven": 476,
-          "kettleBoils": 3811,
-          "phoneCharges": 31759
+          "kgCO2e": 58.1,
+          "kmDriven": 484,
+          "kettleBoils": 3871,
+          "phoneCharges": 32262
         },
         "caveats": [
-          "Range spans 69x between floor and ceiling; the variable is how cache reads are weighted.",
+          "Range spans 70x between floor and ceiling; the variable is how cache reads are weighted.",
           "Opus/Fable emission factors are extrapolated by parameter ratio, not measured.",
           "Base factors: Jegham et al. 2025 (Sonnet-class, via the claude-carbon project)."
         ]
@@ -429,7 +447,7 @@
       "coverage": {
         "tool": "claude-code",
         "measuredFrom": "2026-06-12",
-        "measuredTo": "2026-09-20",
+        "measuredTo": "2026-11-26",
         "isFloor": true,
         "sessionsMeasured": 8,
         "sessionsRetainedFromDeletedLogs": 3,
@@ -439,7 +457,7 @@
           "Any work done outside an AI coding tool entirely."
         ],
         "firstCommitDate": "2026-06-19",
-        "totalCommits": 157,
+        "totalCommits": 162,
         "commitsBeforeMeasuredWindow": 0,
         "commitCoveragePct": 100
       }
@@ -449,36 +467,39 @@
       "manualSources": [],
       "combined": null,
       "measured": {
-        "prompts": 119,
-        "assistantMessages": 873,
-        "sessions": 4,
+        "prompts": 148,
+        "assistantMessages": 1031,
+        "sessions": 8,
         "sessionsRetainedFromDeletedLogs": 0,
-        "activeHours": 5.7,
-        "calendarDays": 3,
+        "activeHours": 6.7,
+        "calendarDays": 7,
         "firstSeen": "2026-11-07",
-        "lastSeen": "2026-11-09"
+        "lastSeen": "2026-11-26"
       },
       "tokens": {
-        "output": 633256,
-        "input": 2044,
-        "cacheWrite": 2245474,
-        "cacheRead": 193320861,
-        "total": 196201635,
-        "cacheReadShare": 98.5
+        "output": 693447,
+        "input": 2440,
+        "cacheWrite": 3018368,
+        "cacheRead": 212034198,
+        "total": 215748453,
+        "cacheReadShare": 98.3
       },
       "work": {
-        "toolCalls": 949,
-        "edits": 76,
-        "bashCommands": 531,
-        "filesTouched": 113,
-        "branches": 2,
-        "prs": 1,
+        "toolCalls": 1113,
+        "edits": 79,
+        "bashCommands": 596,
+        "filesTouched": 123,
+        "branches": 5,
+        "prs": 4,
         "webSearches": 0,
         "compactions": 6,
         "apiErrors": 1
       },
       "models": {
-        "claude-opus-5-5": 196201635,
+        "claude-opus-5-5": 209222032,
+        "claude-sonnet-5-5": 3351424,
+        "claude-fable-5-2": 3149844,
+        "claude-haiku-5-5": 25153,
         "<synthetic>": 0
       },
       "skills": {
@@ -487,23 +508,25 @@
         "portfolio-updater": 6
       },
       "pricing": {
-        "equivalentListPriceUSD": 62.56,
-        "unpricedModels": []
+        "equivalentListPriceUSD": 67.83,
+        "unpricedModels": [
+          "claude-fable-5-2"
+        ]
       },
       "emissions": {
         "gramsCO2e": {
-          "floor": 1443.8,
-          "midpoint": 9857.4,
-          "ceiling": 75759.8
+          "floor": 1557.2,
+          "midpoint": 10946.5,
+          "ceiling": 82638.1
         },
         "headline": {
-          "kgCO2e": 9.9,
-          "kmDriven": 82,
-          "kettleBoils": 657,
-          "phoneCharges": 5476
+          "kgCO2e": 10.9,
+          "kmDriven": 91,
+          "kettleBoils": 730,
+          "phoneCharges": 6081
         },
         "caveats": [
-          "Range spans 52x between floor and ceiling; the variable is how cache reads are weighted.",
+          "Range spans 53x between floor and ceiling; the variable is how cache reads are weighted.",
           "Opus/Fable emission factors are extrapolated by parameter ratio, not measured.",
           "Base factors: Jegham et al. 2025 (Sonnet-class, via the claude-carbon project)."
         ]
@@ -511,9 +534,9 @@
       "coverage": {
         "tool": "claude-code",
         "measuredFrom": "2026-11-07",
-        "measuredTo": "2026-11-09",
+        "measuredTo": "2026-11-26",
         "isFloor": true,
-        "sessionsMeasured": 4,
+        "sessionsMeasured": 8,
         "sessionsRetainedFromDeletedLogs": 0,
         "unmeasured": [
           "Sessions deleted before this archive first recorded them.",
@@ -521,7 +544,7 @@
           "Any work done outside an AI coding tool entirely."
         ],
         "firstCommitDate": "2026-11-07",
-        "totalCommits": 49,
+        "totalCommits": 53,
         "commitsBeforeMeasuredWindow": 0,
         "commitCoveragePct": 100
       }
